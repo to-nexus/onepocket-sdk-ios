@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Fixed
+- **PIN 화면 틀린 PIN 안내** (DEV2TF-3167) — one-wallet(원아이디 모드)은 틀린 PIN 에 남은 시도만 줘(`PinLockInfo.maxAttempts` 0)
+  SDK PIN 화면(원아이디 모드 로그인 PIN 확인 · 서명 · 전송 · 가져오기 2.0 PIN)이 "Attempt -4 of 0" 을 띄우던 것을, 전체 횟수를 모르면
+  「Incorrect PIN. n attempt(s) remaining.」만 보이게 했다. 1.0 복구 PIN 화면에도 같은 규칙을 넣었다(방어 — 지금 그 화면으로 오는 잠금은
+  2.x 경로뿐이라 전체 횟수가 있다). 2.x 처럼 전체 횟수를 주면 지금처럼 잠금 경고와 몇 번째인지 보인다. 잠금(남은 시도 0) · 영구 잠금 처리는 바뀌지 않았다
+
 ### Changed
 - **원아이디 모드 `createWallet()` 기존 지갑 분기** (DEV2TF-3167) — 지갑이 이미 있으면 PIN 을 받아 `/pin/verify` 로 확인하고 저장 PIN 으로 둔 뒤
   주소를 돌려준다(전에는 PIN 없이 주소). Android 와 같게 맞췄다 — 재설치 등으로 저장 PIN 이 없는 기기에서 로그인 때 PIN 이 복구된다.

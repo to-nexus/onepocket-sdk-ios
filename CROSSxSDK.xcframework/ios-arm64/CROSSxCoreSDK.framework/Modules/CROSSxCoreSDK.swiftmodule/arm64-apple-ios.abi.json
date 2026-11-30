@@ -54287,7 +54287,7 @@
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/Migration\/MigrationPresenter.swift",
       "kind": "BooleanLiteral",
-      "offset": 15333,
+      "offset": 15001,
       "length": 5,
       "value": "false"
     },
@@ -55183,7 +55183,7 @@
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/Password\/PasswordPresenter.swift",
       "kind": "BooleanLiteral",
-      "offset": 15671,
+      "offset": 15522,
       "length": 5,
       "value": "false"
     },
@@ -56872,7 +56872,7 @@
       "kind": "StringLiteral",
       "offset": 449,
       "length": 14,
-      "value": "\"3.0.0-beta.5\""
+      "value": "\"3.0.0-beta.6\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
