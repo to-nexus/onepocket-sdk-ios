@@ -190,7 +190,16 @@ try await sdk.signOut()
 let available = sdk.canUseBiometric()
 let enabled = sdk.isBiometricEnabled()
 try await sdk.setBiometricEnabled(true)
+let preference = sdk.biometricPreference()          // Bool? — nil 은 기록 없음
+let preferenceWithoutSDK = ONEpocketSDK.biometricPreference()  // SDK 인스턴스 없이
+ONEpocketSDK.clearBiometricPreference()             // 계정 삭제 · 앱 초기화 때
 ```
+
+`isBiometricEnabled()` 는 저장 PIN 이 지금 생체로 보호되는지만 알려 줍니다. 저장 PIN 을 지우거나 보호 정책으로 폐기하면
+사용자가 설정을 끄지 않았어도 `false` 가 됩니다. 생체 설정을 화면에 보여 줄 때는 사용 의향(`biometricPreference()`)을 함께 봅니다. 의향이 `true` 여도 생체를 쓸 수 있다는 뜻은 아니므로(생체 미등록 기기에서도 `setBiometricEnabled(true)` 는 성공하고 PIN 은 보호 없이 저장됩니다) `canUseBiometric()` 도 함께 봅니다. 의향은 사용자가 고르지 않아도 PIN 저장(지갑 생성 등) 때 현재 보호 여부로 기록되므로, `false` 가 사용자가 명시적으로 껐다는 뜻은 아닙니다.
+의향은 `signOut()` 뒤에도 남아 다음 로그인에 적용되므로, 계정을 지우거나 앱을 초기화할 때 `clearBiometricPreference()` 를 부릅니다.
+
+저장된 PIN 이 없을 때 `setBiometricEnabled(_:)` 는 PIN 입력 화면을 띄우고, 입력한 PIN 을 서버로 확인한 뒤에만 저장합니다. 틀리면 화면에서 다시 입력받고, 확인할 수 없으면(로그인 세션 없음 → `sessionExpired`, 네트워크 오류) 저장하지 않고 그 오류를 던집니다. 로그인 세션이 없으면 PIN 화면을 띄우기 전에 `sessionExpired` 로 끝납니다.
 
 ### 토큰 갱신
 
@@ -274,5 +283,5 @@ MIT License. 자세한 내용은 [LICENSE](LICENSE) 파일을 참고하세요.
 
 ---
 
-**버전**: 3.0.0-beta.3
-**최종 수정일**: 2026-11-22
+**버전**: 3.0.0-beta.5
+**최종 수정일**: 2026-11-30

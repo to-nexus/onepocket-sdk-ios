@@ -14,43 +14,43 @@
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		y9wWtj+p7SeraLvTZj7V41LGxns=
+		P6RvmyZhAbXYRbWNfUcY83ArcaU=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		1U6rYuRJGKKF+COKnNmYfDml05M=
+		4VU2paAOiefESqEArqrZk/nrfWM=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		Xq9Ee5r+T2cblf9d2CQapBM57rQ=
+		mtU9CNZ0tINcULXbQASmoU1iZMo=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		1U6rYuRJGKKF+COKnNmYfDml05M=
+		4VU2paAOiefESqEArqrZk/nrfWM=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		/Xyp1tl/HAQEUjGGK0jMDBfOl3w=
+		SzGX6+xe2PS15vG2ty3KXn+A2SA=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		y9wWtj+p7SeraLvTZj7V41LGxns=
+		P6RvmyZhAbXYRbWNfUcY83ArcaU=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ErA0mQk5fCMRzmxYW+kpzvGzf20=
+		UCXaIGAaaSxPyoH9ml09mQ6854w=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		LLG9hJGXA+Lhy0koNQIbNX6Gdv4=
+		ps854jXH93n41mtRMk9uP1VN3F8=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ErA0mQk5fCMRzmxYW+kpzvGzf20=
+		UCXaIGAaaSxPyoH9ml09mQ6854w=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		56UOWSrPWrEO1g3gQsi7ezX2goI=
+		Ju5FwsYrIZbNZ2qavpMA43f0eWI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,70 +70,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+V96n10+NHQqaI9ONqjI7CVJ0SqLYtlD8ZK5c/IIP7c=
+			dcojJBE+kL6Szq389FVrvojO5GZaI8/4N/XBYSLncxU=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1/0Ip/PtpkZ7UiH4CAiVGPVLh4HHNyHT5EqpGz8z8T0=
+			S0D+hoPbQCqp16k93Wq0yLenQQVNk69aa/w8s8TGceg=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WplhfouU6iABRcPA557S6Q461qs/G5pw4yXkzIn8nfM=
+			USue2laAZgoOZl/DgwW70FlhNPca6qYRcjVCqwE1bK4=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1/0Ip/PtpkZ7UiH4CAiVGPVLh4HHNyHT5EqpGz8z8T0=
+			S0D+hoPbQCqp16k93Wq0yLenQQVNk69aa/w8s8TGceg=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			v2r9PJJ/qnOqYGyCgJL7N5c5ieRQjHx6NVn/6YCkTSM=
+			ZlGY03dJ7mBorxqqqMoC2r9fDA2z+TmRy2JEjR/KUBY=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+V96n10+NHQqaI9ONqjI7CVJ0SqLYtlD8ZK5c/IIP7c=
+			dcojJBE+kL6Szq389FVrvojO5GZaI8/4N/XBYSLncxU=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2rgHLRFOBEnPOVMAao3tJXgf0Oij5IrFpFb0qUK9XwI=
+			5C7r/GUq7fw+E1puCCI45qRQDXw+DfnO+iQ0tZzuSGA=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Oy4ksyHWCingJF/3RUu/P4DJ8LGA6V6n7F/Fb0g9tPw=
+			6dDGHFs12+nRdQdeY6HMY6Ryo8v00cQ3GJw3VNlSM0g=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2rgHLRFOBEnPOVMAao3tJXgf0Oij5IrFpFb0qUK9XwI=
+			5C7r/GUq7fw+E1puCCI45qRQDXw+DfnO+iQ0tZzuSGA=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nST+TKVkJowZOSTdVbDV6XAHRHjRmxUJTtyb4KtG1JA=
+			KLhK6ZizHUBf2wdq4JyvDUu/eo8RaHABi1criucPMrQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

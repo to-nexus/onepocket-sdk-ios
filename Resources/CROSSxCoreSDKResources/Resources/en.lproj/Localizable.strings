@@ -169,6 +169,7 @@
 "error.crossx.password_locked_permanent" = "Account is permanently locked due to too many failed PIN attempts.";
 "error.crossx.password_locked_attempts" = "Incorrect PIN. %d attempt(s) remaining.";
 "error.crossx.wallet_inconsistent_state" = "Wallet is in an inconsistent state. Please contact support.";
+"error.crossx.country_blocked" = "ONEpocket is not available in your country.";
 "error.crossx.hmac_signature_missing" = "X-HMAC-Signature header is required for this API.";
 "error.crossx.hmac_signature_invalid" = "HMAC signature verification failed.";
 "error.crossx.hmac_key_not_configured" = "HMAC key is not configured. Set hmacKey when initializing ONEpocketPrivateSDK.";
@@ -211,3 +212,27 @@
 "error.oneid.timeout" = "ONE ID sign-in timed out. Please try again.";
 "error.oneid.session_evicted" = "You were signed out because you signed in on another device.";
 "error.oneid.session_ended" = "Your ONE ID session has ended. Please sign in again.";
+
+/* 기존 지갑 가져오기 (DEV2TF-3167) — 임시 문구, 기획 확정 전 */
+"error.crossx.legacy_migration.support" = "We couldn't bring over your previous wallet. Please contact customer support.";
+"error.crossx.legacy_migration.account_mismatch" = "This ONE ID is linked to a different account from the wallet on this device.";
+"error.crossx.legacy_migration.convert_first" = "Your previous wallet needs to be updated before it can be moved.";
+"error.crossx.legacy_migration.unavailable" = "Wallet transfer is not available right now. Please try again later.";
+"error.crossx.legacy_migration.pin_locked" = "Your previous PIN is locked.";
+"error.crossx.legacy_migration.pin_locked_until" = "Your previous PIN is locked. Please try again after %@.";
+"error.crossx.legacy_migration.retry_later" = "Something went wrong. Please try again in a moment.";
+"legacy_import.found.title" = "Bring over your wallet";
+"legacy_import.found.v2_message" = "We found your existing wallet.\n%@\nEnter your existing PIN to keep using this address. Wrong attempts also count toward the lock on your existing wallet.";
+"legacy_import.found.v1_message" = "We found your existing wallet backup. Set a new 6-digit PIN, then enter your 4-digit recovery PIN. Wrong recovery PIN attempts also count toward the lock on your existing backup. Your address will be shown after the transfer.";
+"legacy_import.continue" = "Continue";
+"legacy_import.cancel" = "Cancel";
+"legacy_import.done.title" = "Wallet brought over";
+"legacy_import.done.message" = "Your wallet address is\n%@";
+"legacy_import.ok" = "OK";
+"legacy_import.not_found.title" = "No previous wallet found";
+"legacy_import.not_found.message" = "We couldn't find a previous wallet linked to this ONE ID.";
+"legacy_import.not_found.create" = "Create new wallet";
+"legacy_import.create_warning.title" = "Create a new wallet?";
+"legacy_import.create_warning.message" = "If you create a new wallet, you won't be able to bring over a previous wallet later.";
+"legacy_import.create_warning.confirm" = "Create";
+"legacy_import.recovery_pin.invalid" = "Enter your 4-digit recovery PIN.";

@@ -190,7 +190,23 @@ try await sdk.signOut()
 let available = sdk.canUseBiometric()
 let enabled = sdk.isBiometricEnabled()
 try await sdk.setBiometricEnabled(true)
+let preference = sdk.biometricPreference()          // Bool? — nil means never recorded
+let preferenceWithoutSDK = ONEpocketSDK.biometricPreference()  // without an SDK instance
+ONEpocketSDK.clearBiometricPreference()             // on account deletion / app reset
 ```
+
+`isBiometricEnabled()` only tells whether the stored PIN is currently biometric-protected. It becomes `false` when the stored PIN
+is cleared or discarded by the protection policy, even if the user never turned biometrics off. Read the preference
+(`biometricPreference()`) together when showing the biometric setting. A `true` preference does not mean biometrics are usable
+(on a device with no enrolled biometrics `setBiometricEnabled(true)` still succeeds and the PIN is stored unprotected), so check
+`canUseBiometric()` as well. The preference is also recorded on PIN saves the user did not choose (e.g. wallet creation) from the
+current protection state, so `false` does not necessarily mean the user explicitly turned biometrics off. The preference survives `signOut()` and applies to the
+next sign-in, so call `clearBiometricPreference()` when deleting the account or resetting the app.
+
+When no PIN is stored, `setBiometricEnabled(_:)` shows the PIN entry screen and saves the entered PIN only after the server
+verifies it. A wrong PIN is asked again on the screen; if the PIN cannot be verified (no signed-in session → `sessionExpired`,
+network error) nothing is saved and that error is thrown. Without a signed-in session it fails with `sessionExpired` before
+showing the PIN screen.
 
 ### Token Refresh
 
@@ -274,5 +290,5 @@ MIT License. See [LICENSE](LICENSE) for details.
 
 ---
 
-**Version**: 3.0.0-beta.3
-**Last updated**: 2026-11-22
+**Version**: 3.0.0-beta.5
+**Last updated**: 2026-11-30

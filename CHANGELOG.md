@@ -2,6 +2,42 @@
 
 ## [Unreleased]
 
+### Changed
+- **원아이디 모드 `createWallet()` 기존 지갑 분기** (DEV2TF-3167) — 지갑이 이미 있으면 PIN 을 받아 `/pin/verify` 로 확인하고 저장 PIN 으로 둔 뒤
+  주소를 돌려준다(전에는 PIN 없이 주소). Android 와 같게 맞췄다 — 재설치 등으로 저장 PIN 이 없는 기기에서 로그인 때 PIN 이 복구된다.
+  PIN 화면을 닫으면 `userReject`. 요구사항: `context/features/oneid-onewallet.md` AC-9
+
+### Added
+- **원아이디 모드 기존 지갑 가져오기** (DEV2TF-3167) — 원아이디 세션에서 `createWallet()` 은 지갑이 없으면 기존 지갑 가져오기 판단을
+  **반드시 먼저** 한다(결정 0011). 기존 2.0 회원은 가져올 주소를 보여 주고 2.0 PIN 으로, 1.0 백업 회원은 새 PIN · 1.0 복구 PIN 으로 같은 주소의
+  3.0 지갑을 가져온다. 가져올 지갑이 없거나(`imports/source` `none`) 구 계정이 없을 때(`claim` 404 `NO_ACCOUNT`, 사용자 선택 · 경고 뒤)만 새로 만든다.
+  막히면 새 지갑 없이 `ONEpocketError.legacyMigrationStopped(LegacyMigrationStopReason)`(`errorCode` `LEGACY_MIGRATION_STOPPED`, numeric `code` 없음,
+  로그아웃 신호 아님)로 끝난다 — 이유: `support` · `accountMismatch` · `convertLegacyFirst` · `importUnavailable` · `pinLocked(until:)` · `retryLater`.
+  `createWallet(migrateAutomatically:legacyV1:)` 에 기기의 1.0 데이터(`LegacyV1DeviceState` `.none` · `.local` · `.backup`, 기본 `.none`)를 넘긴다.
+  기기의 2.x 지갑은 SDK 가 2.x 저장소로 확인한다. `signInWithOneId()` 는 ONE ID 콜백의 `encrypted_idp_sub` 를 one-oauth 토큰 교환에
+  `encrypted_idp_sub` · `idp_state` 로 싣는다(값 없으면 생략, 로그 없음). 새 case 라 `default` 없는 `switch` 는 이 case 를 추가해야 컴파일된다.
+  가져오기 화면 문구는 기획 확정 전 임시(en · ko). 서버 규격은 dev · stage 초안(운영 미배포) — `claim` 404 `reason` 은 dev · stage 에만 있어 운영 배포 전엔 404 가
+  모두 `support` 다. **운영 서버에 가져오기 · onboarding 이 배포되기 전에는 운영 앱에 내지 않는다**(onboarding 이 없으면 원아이디 모드 지갑 생성이 막힌다).
+  `migrateAutomatically: false` 면 가져오기 · 찾지 못함 화면이 필요할 때 `migrationRequired`. 본문을 남기지 않는 원아이디 · one-wallet 네트워크는 debug 로그에서 URL 쿼리도 가린다.
+  요구사항: `context/features/legacy-import.md`
+- **접속 국가 차단 오류** (DEV2TF-3141) — one-wallet-api 가 HTTP 403 · code `COUNTRY_BLOCKED` 를 주면 공개 오류
+  `ONEpocketError.countryBlocked`(`errorCode` `COUNTRY_BLOCKED`, numeric `code` 없음)로 낸다. 로그아웃 신호가 아니고(`requiresSignOut == false`)
+  재시도하지 않는다. 문구는 SDK 다국어 리소스(en · ko). 새 case 라 `default` 없는 `switch` 는 이 case 를 추가해야 컴파일된다.
+  국가 차단으로 끝난 PIN 변경은 저장 PIN 을 지우지 않는다. 원아이디 세션이 저장된 상태의 2.x `signIn` · `signInAgain` · `signInWithJWT` 는
+  로그인 직후 지갑 확인이 막히면 이 오류를 던지며, 이때 2.x 세션(토큰)은 이미 저장돼 남는다.
+  서명 · 전송은 서버에 묻기 전에 PIN 입력 · 생체 인증이 먼저 나와 그 뒤에 이 오류를 받는다.
+  요구사항: `context/features/oneid-onewallet.md` AC-10a
+- **원아이디 로그인 화면 언어 지정** (DEV2TF-3120) — `signInWithOneId(language: SDKLocale? = nil)`.
+  넘긴 값(`.ko` · `.en`)을 ONE ID 인가 요청 `lang` 으로 보낸다. 인자 없이 부르면 전과 같이 `lang` 을 보내지 않아 ONE ID 웹이
+  기기 언어를 따른다(한국어 기기면 한국어 화면). `SDKConfig.locale` 은 ONE ID 화면에 쓰지 않는다 — 앱 언어와 맞추려면 여기에 넘긴다.
+  소스는 그대로 컴파일되지만 3.0.0-beta.1 ~ 3 바이너리로 빌드한 앱은 다시 빌드해야 한다. 요구사항: `context/features/oneid-onewallet.md` AC-3a
+- **생체 인증 사용 의향 조회 · 삭제 공개 API** (DEV2TF-2952) — `ONEpocketSDK` 의 `biometricPreference() -> Bool?` ·
+  `clearBiometricPreference()`(인스턴스), 그리고 SDK 인스턴스가 없을 때(생성 전 · `signOut()` 뒤) 쓰는 같은 이름의 static 버전. `isBiometricEnabled()` 는 저장 PIN 이 지금 생체로 보호되는지만 알려 줘,
+  저장 PIN 을 지우거나 보호 정책으로 폐기하면 사용자가 설정을 끄지 않았어도 `false` 가 된다. 의향은 그때도 남아
+  다음 PIN 저장에 적용되므로, 생체 설정 표시에는 이 값을 함께 본다(기록 없음은 `nil`). 의향 삭제는 저장 PIN 을 지우지 않으며
+  계정 삭제 · 앱 초기화 때 호스트 앱이 부른다. `PasswordStorePort` 에 같은 요구사항을 기본 구현(`nil` · 아무 일 없음)과 함께
+  추가해 기존 구현체는 그대로 컴파일된다. 요구사항: `context/features/biometric-settings.md`
+
 ### Fixed
 - **원아이디 모드 확인 화면 없는 서명 · 전송** (DEV2TF-2909) — `ONEpocketPrivateSDK` 의 `signMessageSkipConfirm` ·
   `signTypedDataSkipConfirm` · `signTransactionSkipConfirm` · `sendTransactionSkipConfirm`(· `...WithWaitForReceiptSkipConfirm`)이
@@ -10,6 +46,13 @@
   `ONEpocketOneWalletPrivateOperations.withSigningPin` · `ONEpocketOneWalletSigningRequest` 추가
 
 ### Changed
+- **2.x `setBiometricEnabled` 가 입력 PIN 을 서버로 확인한 뒤 저장** (DEV2TF-2953) — 저장 PIN 이 없을 때 PIN 화면에서 받은 PIN 을
+  `POST /mnemonic/verify-password` 로 확인한 뒤에만 저장한다(원아이디 모드는 DEV2TF-2910 부터 같았다). 전에는 확인 없이 저장해
+  틀린 PIN 으로도 생체 설정 변경이 성공하고, 다음 서명에서 틀린 PIN 으로 시도 횟수를 썼다. 틀리면 PIN 화면에서 다시 받고,
+  잠기면 화면 안에 잠금 안내, 닫으면 `userReject`. 확인할 수 없으면(세션 없음 → `sessionExpired`, 네트워크 오류) 저장하지 않고
+  그 오류를 던진다 — 2.x 세션이 없으면 PIN 화면을 띄우기 전에. 확인 호출은 PIN 화면을 띄울 때 정한 경로로 고정하고,
+  그 사이 원아이디 로그인 · 로그아웃으로 저장 PIN 세대가 바뀌면 2.x PIN 을 저장하지 않는다(세대 확인 · 쓰기는
+  `OneWalletPinStore` 쓰기 차례에서 한 번에, 이때는 오류 없이 끝나니 결과가 중요하면 `isBiometricEnabled()` 로 다시 확인). 요구사항: `context/features/biometric-settings.md` AC-6 ~ AC-9
 - **원아이디 모드 PIN 을 2.x 와 같게 저장** (DEV2TF-2910) — 메모리 15분 재사용 · 위험 요청(승인 · Permit) 재확인을 없애고,
   2.x 와 같은 Keychain 항목에 저장해 만료 없이 재사용한다. 앱을 다시 실행해도 PIN 을 다시 묻지 않는다.
   생체 보호는 2.x 와 같이 `setBiometricEnabled` 가 정한다. 원아이디 로그인 · 로그아웃 · 탈퇴 · 세션 종료 감지 때 저장 PIN 을 지운다

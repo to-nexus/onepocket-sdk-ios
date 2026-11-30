@@ -320,6 +320,10 @@ public enum L10n {
   public static var errorWalletInconsistentState: Swift::String {
     get
   }
+  public static var errorCountryBlocked: Swift::String {
+    get
+  }
+  public static func errorLegacyMigrationStopped(_ reason: CROSSxCoreSDK::LegacyMigrationStopReason) -> Swift::String
   public static var errorOneIdTermsNotAgreed: Swift::String {
     get
   }
@@ -495,6 +499,7 @@ final public class KeychainPasswordStoreAdapter : CROSSxCoreSDK::PasswordStorePo
   final public func clearBiometricPreference()
   final public func isBiometricAvailable() -> Swift::Bool
   final public func isBiometricEnabled() -> Swift::Bool
+  final public func biometricPreference() -> Swift::Bool?
   @objc deinit
 }
 public enum PasswordStoreError : Foundation::LocalizedError {
@@ -685,11 +690,15 @@ public protocol PasswordStorePort : Swift::Sendable {
   func clearPassword() async throws
   func isBiometricAvailable() -> Swift::Bool
   func isBiometricEnabled() -> Swift::Bool
+  func biometricPreference() -> Swift::Bool?
+  func clearBiometricPreference()
 }
 extension CROSSxCoreSDK::PasswordStorePort {
   public func savePassword(_ password: Swift::String, useBiometric: Swift::Bool) async throws
   public func isBiometricAvailable() -> Swift::Bool
   public func isBiometricEnabled() -> Swift::Bool
+  public func biometricPreference() -> Swift::Bool?
+  public func clearBiometricPreference()
 }
 public protocol PinEncryptorPort : Swift::Sendable {
   func encrypt(_ pin: Swift::String) async throws -> Swift::String
@@ -1008,6 +1017,8 @@ public enum ONEpocketError : Foundation::LocalizedError, Swift::Sendable {
   case oneIdSessionRevoked
   case oneIdSessionExpired
   case oneIdSessionInvalid
+  case countryBlocked
+  case legacyMigrationStopped(CROSSxCoreSDK::LegacyMigrationStopReason)
   public var errorDescription: Swift::String? {
     get
   }
@@ -1023,6 +1034,28 @@ public enum ONEpocketError : Foundation::LocalizedError, Swift::Sendable {
 }
 @available(*, deprecated, renamed: "ONEpocketError")
 public typealias CROSSxError = CROSSxCoreSDK::ONEpocketError
+public enum LegacyV1DeviceState : Swift::String, Swift::Sendable, Swift::Equatable {
+  case none
+  case local
+  case backup
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum LegacyMigrationStopReason : Swift::Sendable, Swift::Equatable {
+  case support
+  case accountMismatch
+  case convertLegacyFirst
+  case importUnavailable
+  case pinLocked(until: Foundation::Date?)
+  case retryLater
+  public var code: Swift::String {
+    get
+  }
+  public static func == (a: CROSSxCoreSDK::LegacyMigrationStopReason, b: CROSSxCoreSDK::LegacyMigrationStopReason) -> Swift::Bool
+}
 public struct EvmTransactionRequest : Swift::Sendable {
   public let from: Swift::String
   public let to: Swift::String
@@ -1598,9 +1631,13 @@ public class WithdrawUseCase : @unchecked Swift::Sendable {
   final public func getUserInfo() async throws -> CROSSxCoreSDK::SDKUserInfo
   final public func canUseBiometric() -> Swift::Bool
   final public func isBiometricEnabled() -> Swift::Bool
+  final public func biometricPreference() -> Swift::Bool?
+  final public func clearBiometricPreference()
+  public static func biometricPreference() -> Swift::Bool?
+  public static func clearBiometricPreference()
   final public func setBiometricEnabled(_ enabled: Swift::Bool) async throws
   final public func checkWallet() async throws -> CROSSxCoreSDK::WalletCheckStatus
-  final public func createWallet(migrateAutomatically: Swift::Bool = true) async throws -> CROSSxCoreSDK::CreateWalletResponse
+  final public func createWallet(migrateAutomatically: Swift::Bool = true, legacyV1: CROSSxCoreSDK::LegacyV1DeviceState = .none) async throws -> CROSSxCoreSDK::CreateWalletResponse
   final public func getAddress(index: Swift::Int = 0) async throws -> CROSSxCoreSDK::GetAddressResponse
   final public func getAddresses() async throws -> CROSSxCoreSDK::GetAddressesResponse
   final public func setAddressNames(_ names: [CROSSxCoreSDK::AddressNameEntry]) async throws
@@ -1661,7 +1698,7 @@ public struct ONEpocketOneIdSession : Swift::Equatable, Swift::Sendable {
 }
 extension CROSSxCoreSDK::ONEpocketSDK {
   final public func isOneIdLoginAvailable() -> Swift::Bool
-  final public func signInWithOneId() async throws -> CROSSxCoreSDK::ONEpocketOneIdSession
+  final public func signInWithOneId(language: CROSSxCoreSDK::SDKLocale? = nil) async throws -> CROSSxCoreSDK::ONEpocketOneIdSession
   final public func getOneIdSession() async throws -> CROSSxCoreSDK::ONEpocketOneIdSession?
   final public func signOutOneId() async
 }
@@ -1688,6 +1725,8 @@ extension CROSSxCoreSDK::HTTPMethod : Swift::Equatable {}
 extension CROSSxCoreSDK::HTTPMethod : Swift::Hashable {}
 extension CROSSxCoreSDK::HTTPMethod : Swift::RawRepresentable {}
 extension CROSSxCoreSDK::SDKSignInProvider : Swift::Hashable {}
+extension CROSSxCoreSDK::LegacyV1DeviceState : Swift::Hashable {}
+extension CROSSxCoreSDK::LegacyV1DeviceState : Swift::RawRepresentable {}
 extension CROSSxCoreSDK::PrepareAction : Swift::Equatable {}
 extension CROSSxCoreSDK::PrepareAction : Swift::Hashable {}
 extension CROSSxCoreSDK::PrepareAction : Swift::RawRepresentable {}
