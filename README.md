@@ -290,5 +290,5 @@ MIT License. See [LICENSE](LICENSE) for details.
 
 ---
 
-**Version**: 3.0.0-beta.8
+**Version**: 3.0.0-beta.9
 **Last updated**: 2026-12-01

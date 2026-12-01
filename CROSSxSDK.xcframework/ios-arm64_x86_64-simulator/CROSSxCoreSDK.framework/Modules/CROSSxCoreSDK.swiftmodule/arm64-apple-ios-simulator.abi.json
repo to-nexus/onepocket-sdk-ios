@@ -56879,7 +56879,7 @@
       "kind": "StringLiteral",
       "offset": 449,
       "length": 14,
-      "value": "\"3.0.0-beta.8\""
+      "value": "\"3.0.0-beta.9\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
