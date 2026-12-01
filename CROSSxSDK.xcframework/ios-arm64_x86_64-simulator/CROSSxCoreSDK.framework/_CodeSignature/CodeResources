@@ -14,7 +14,7 @@
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		VdeF4ey7ioUwXF/HfXXcU9k5Ih0=
+		PaH0zo5+OHDD+ew4YEmsQbrxIno=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		xoptmQtATIaTgXNGkq8TYBSuhaw=
+		feU8fGMgCzJguRz1qb/4IS7w+ks=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		VdeF4ey7ioUwXF/HfXXcU9k5Ih0=
+		PaH0zo5+OHDD+ew4YEmsQbrxIno=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		tPGxWymbE5Uq2r4waWf5wAdaNow=
+		IB27bVgVM4tW27QHYSsMdJ2ACAc=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BZqphzyoqax1mE95A6NiLM3XCTraNbcDprA9hzC/0pw=
+			kblG2U3X6eJ1FCPXtL4RLHcpwxLhqDHGuCifpZUVhAs=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nMzq3Cv1OBOuih3W7f//HdSz1lgf/KG7PLNIg0r+KrE=
+			u4wnQeAw2MY/5JfFguzv4ch5zKvfuJUZwoPlmbRia28=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BZqphzyoqax1mE95A6NiLM3XCTraNbcDprA9hzC/0pw=
+			kblG2U3X6eJ1FCPXtL4RLHcpwxLhqDHGuCifpZUVhAs=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RZNiHlFpYNqM4iDRDY+BATiAI0LQQXHb9t2CCZ6BOA0=
+			3d9ZBV2bBMsH1H1QgCEwB+iZo7IgGaAUYG6a1CDYI7c=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

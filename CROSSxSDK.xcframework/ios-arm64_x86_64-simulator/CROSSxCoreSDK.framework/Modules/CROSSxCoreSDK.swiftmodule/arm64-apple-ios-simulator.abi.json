@@ -56879,7 +56879,7 @@
       "kind": "StringLiteral",
       "offset": 449,
       "length": 14,
-      "value": "\"3.0.0-beta.7\""
+      "value": "\"3.0.0-beta.8\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
@@ -56940,203 +56940,203 @@
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "Array",
-      "offset": 18724,
+      "offset": 18808,
       "length": 12,
       "value": "[1007, 1008]"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "Array",
-      "offset": 18859,
+      "offset": 18943,
       "length": 16,
       "value": "[100, 101, 1001]"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 22355,
+      "offset": 22439,
       "length": 44,
       "value": "\"https:\/\/wallet-server.crosstoken.io\/api\/v2\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 22997,
+      "offset": 23081,
       "length": 4,
       "value": "\", \""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 23022,
+      "offset": 23106,
       "length": 68,
       "value": "\"ONE ID login is not configured. Add the ONE ID keys to Info.plist.\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 38279,
+      "offset": 38363,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 55086,
+      "offset": 55170,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 57644,
+      "offset": 57728,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 66817,
+      "offset": 66901,
       "length": 12,
       "value": "\"0x3B9ACA00\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 66902,
+      "offset": 66986,
       "length": 12,
       "value": "\"0x77359400\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 81300,
+      "offset": 81384,
       "length": 6,
       "value": "30000"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 81338,
+      "offset": 81422,
       "length": 5,
       "value": "1000"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 82583,
+      "offset": 82667,
       "length": 9,
       "value": "\"Account\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 84323,
+      "offset": 84407,
       "length": 9,
       "value": "\"Account\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 85602,
+      "offset": 85686,
       "length": 9,
       "value": "\"Account\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 87411,
+      "offset": 87495,
       "length": 9,
       "value": "\"Account\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 88358,
+      "offset": 88442,
       "length": 9,
       "value": "\"Account\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 91248,
+      "offset": 91332,
       "length": 8,
       "value": "\"latest\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 92370,
+      "offset": 92454,
       "length": 8,
       "value": "\"latest\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 93736,
+      "offset": 93820,
       "length": 9,
       "value": "\"pending\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 97025,
+      "offset": 97109,
       "length": 22,
       "value": "\"eth_getBlockByNumber\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 97078,
+      "offset": 97162,
       "length": 8,
       "value": "\"latest\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 97095,
+      "offset": 97179,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 97274,
+      "offset": 97358,
       "length": 59,
       "value": "\"getBaseFeePerGas failed: [\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 97314,
+      "offset": 97398,
       "length": 1,
       "value": "\"] \""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 97332,
+      "offset": 97416,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 97448,
+      "offset": 97532,
       "length": 37,
       "value": "\"getBaseFeePerGas returned no result\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 101688,
+      "offset": 101772,
       "length": 6,
       "value": "30000"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 101726,
+      "offset": 101810,
       "length": 5,
       "value": "1000"
     },

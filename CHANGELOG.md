@@ -3,6 +3,12 @@
 ## [Unreleased]
 
 ### Changed
+- **기존 지갑 가져오기 안내 화면** — 원아이디 모드 `createWallet()` 의 가져오기 안내 · 확인(2.0 · 1.0 안내, 찾지 못함, 새로 만들기 경고,
+  완료)을 시스템 알림 대신 하단 시트로 띄운다(원포켓 시안). 색은 `SDKConfig.themeTokens` 를 따른다. 2.0 안내 문구를 바꾸고
+  가져올 주소는 카드로, 틀린 PIN 이 기존 지갑 잠금에 쌓인다는 안내는 따로 보인다. 바깥(dim) 탭은 취소와 같다(`userRejected`).
+  요구사항: `context/features/legacy-import.md` O-2
+
+### Changed
 - **원아이디 로그인 계정 선택** (DEV2TF-3223) — `signInWithOneId()` 가 ONE ID 인가 요청에 늘 `prompt=select_account` 를 싣는다. ONE ID 로그인 세션이
   남아 있어도 로그인 화면(IdP 선택) · Google 계정 선택이 나와 로그아웃 뒤 다른 계정으로 들어올 수 있다(Apple 은 계정 선택 옵션 없음).
   ONE ID 세션은 지우지 않는다. 공개 API 변경 없음. 근거: 연동규격서 1.1 인가 요청 `prompt`(2026-11-30), Android 와 같게.
