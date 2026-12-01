@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Changed
+- **원아이디 로그인 계정 선택** (DEV2TF-3223) — `signInWithOneId()` 가 ONE ID 인가 요청에 늘 `prompt=select_account` 를 싣는다. ONE ID 로그인 세션이
+  남아 있어도 로그인 화면(IdP 선택) · Google 계정 선택이 나와 로그아웃 뒤 다른 계정으로 들어올 수 있다(Apple 은 계정 선택 옵션 없음).
+  ONE ID 세션은 지우지 않는다. 공개 API 변경 없음. 근거: 연동규격서 1.1 인가 요청 `prompt`(2026-11-30), Android 와 같게.
+  요구사항: `context/features/oneid-onewallet.md` AC-3b
+
 ### Fixed
 - **PIN 화면 틀린 PIN 안내** (DEV2TF-3167) — one-wallet(원아이디 모드)은 틀린 PIN 에 남은 시도만 줘(`PinLockInfo.maxAttempts` 0)
   SDK PIN 화면(원아이디 모드 로그인 PIN 확인 · 서명 · 전송 · 가져오기 2.0 PIN)이 "Attempt -4 of 0" 을 띄우던 것을, 전체 횟수를 모르면

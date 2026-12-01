@@ -56002,7 +56002,14 @@
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Ports\/OneIdAuthPort.swift",
       "kind": "StringLiteral",
-      "offset": 2640,
+      "offset": 1258,
+      "length": 16,
+      "value": "\"select_account\""
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Ports\/OneIdAuthPort.swift",
+      "kind": "StringLiteral",
+      "offset": 3334,
       "length": 10,
       "value": "\"redacted\""
     },
@@ -56149,28 +56156,28 @@
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Services\/OneIdAuthProtocol.swift",
       "kind": "IntegerLiteral",
-      "offset": 4865,
+      "offset": 4966,
       "length": 4,
       "value": "4096"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Services\/OneIdAuthProtocol.swift",
       "kind": "Dictionary",
-      "offset": 6755,
+      "offset": 6856,
       "length": 106,
       "value": "[(\"Content-Type\", \"application\/x-www-form-urlencoded\"), (\"Accept\", \"application\/json\")]"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Services\/OneIdAuthProtocol.swift",
       "kind": "StringLiteral",
-      "offset": 13198,
+      "offset": 13299,
       "length": 64,
       "value": "\"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Services\/OneIdAuthProtocol.swift",
       "kind": "StringLiteral",
-      "offset": 13297,
+      "offset": 13398,
       "length": 6,
       "value": "\"-._~\""
     },
@@ -56872,7 +56879,7 @@
       "kind": "StringLiteral",
       "offset": 449,
       "length": 14,
-      "value": "\"3.0.0-beta.6\""
+      "value": "\"3.0.0-beta.7\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
