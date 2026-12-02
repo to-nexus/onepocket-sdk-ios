@@ -1637,7 +1637,7 @@ public class WithdrawUseCase : @unchecked Swift::Sendable {
   public static func clearBiometricPreference()
   final public func setBiometricEnabled(_ enabled: Swift::Bool) async throws
   final public func checkWallet() async throws -> CROSSxCoreSDK::WalletCheckStatus
-  final public func createWallet(migrateAutomatically: Swift::Bool = true, legacyV1: CROSSxCoreSDK::LegacyV1DeviceState = .none) async throws -> CROSSxCoreSDK::CreateWalletResponse
+  final public func createWallet(migrateAutomatically: Swift::Bool = true, legacyV1: CROSSxCoreSDK::LegacyV1DeviceState = .none, deviceWalletAddress: Swift::String? = nil) async throws -> CROSSxCoreSDK::CreateWalletResponse
   final public func getAddress(index: Swift::Int = 0) async throws -> CROSSxCoreSDK::GetAddressResponse
   final public func getAddresses() async throws -> CROSSxCoreSDK::GetAddressesResponse
   final public func setAddressNames(_ names: [CROSSxCoreSDK::AddressNameEntry]) async throws

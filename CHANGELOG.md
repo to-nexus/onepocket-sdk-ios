@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+### Added
+- **기존 지갑 가져오기 — 기기 지갑과 다른 원아이디 계정 판정** (DEV2TF-3246) — `createWallet(migrateAutomatically:legacyV1:deviceWalletAddress:)`.
+  호스트 앱이 기기에 남은 기존 지갑(2.x · 1.0)의 주 주소를 넘기면, 로그인한 원아이디 계정의 지갑이 그 주소가 아닐 때 PIN · 서버 변경 전에
+  `legacyMigrationStopped(.accountMismatch)` 로 멈춘다 — 3.0 지갑이 이미 있는 계정(PIN 화면 전, 앱 값으로만 대조), `v2` index 0 이 알려진
+  기기 주소(2.x 저장소 값 · 앱 값) 중 하나라도 다를 때, `choice=new` 인데 기기에 지갑이 있을 때, 1.0 데이터 없이 앱 주소만 있는데 이 계정에
+  2.0 지갑이 없을 때(404 · `v1` · 출처 없음 — 새로 만들지 않음). 기본값 `nil` 이어도 2.x 세션이 남은 기기의
+  `choice=new` 는 이제 새로 만들지 않고 멈춘다(전에는 새로 만듦). 요구사항: `context/features/legacy-import.md` AC-22
+
 ### Changed
 - **기존 지갑 가져오기 2.0 확인 시트 리뉴얼** — 제목 「You already have a ONEpocket」, 체크 아이콘이 있는 주소 박스, 연결 안내 문구
   (원포켓 리뉴얼 시안). 확인 시트의 PIN 잠금 안내 줄은 시안대로 뺐다. 모든 가져오기 시트 제목 18pt
