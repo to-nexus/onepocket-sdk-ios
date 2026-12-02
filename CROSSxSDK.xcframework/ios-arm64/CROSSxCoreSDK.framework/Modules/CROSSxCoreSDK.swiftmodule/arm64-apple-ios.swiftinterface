@@ -1694,7 +1694,20 @@ public struct ONEpocketOneIdSession : Swift::Equatable, Swift::Sendable {
   public let userId: Swift::String
   public let expiresAt: Foundation::Date
   public let scope: Swift::String?
+  public let email: Swift::String
+  public let idType: Swift::String
   public static func == (a: CROSSxCoreSDK::ONEpocketOneIdSession, b: CROSSxCoreSDK::ONEpocketOneIdSession) -> Swift::Bool
+}
+extension CROSSxCoreSDK::ONEpocketOneIdSession : Swift::CustomStringConvertible, Swift::CustomDebugStringConvertible, Swift::CustomReflectable {
+  public var description: Swift::String {
+    get
+  }
+  public var debugDescription: Swift::String {
+    get
+  }
+  public var customMirror: Swift::Mirror {
+    get
+  }
 }
 extension CROSSxCoreSDK::ONEpocketSDK {
   final public func isOneIdLoginAvailable() -> Swift::Bool

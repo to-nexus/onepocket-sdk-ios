@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### Added
+- **원아이디 세션에 이메일 · 로그인 수단** (DEV2TF-3262) — `ONEpocketOneIdSession` 에 `email: String` · `idType: String`(모르면 빈 문자열).
+  이메일은 one-oauth 교환 응답 id_token 의 `email`(교환 scope 를 `openid profile email offline_access` 로), 없으면 ONE ID id_token 의 `email`.
+  `idType` 은 ONE ID id_token 의 `id_type` 원문(`GOOGLE` · `APPLE`). 로그인할 때만 받아 세션에 저장하고 갱신해도 유지한다 —
+  이 버전 전에 로그인한 세션은 다시 로그인할 때까지 빈 문자열이다. 이메일 · `id_type` 은 앞뒤 공백을 지운다(Android 와 같음).
+  이메일은 SDK 로그 · `description` · `debugDescription` · `dump` 에 남기지 않는다(`hasEmail` 만). 운영 one-oauth 클라이언트가 `email` scope 를 허용해야 한다.
+
 ### Changed
 - **1.0 백업 회원 `v1` 가져오기의 기대 주소** (DEV2TF-3246) — 1.0 데이터가 있는 기기(백업 · 로컬)에서 앱이 `deviceWalletAddress` 를 넘기면
   `v1` 가져오기 요청에 그 주소를 `expected_address` 로 싣는다(1.0 데이터는 서버 백업을 기기로 받아 쓰므로 같은 지갑).
