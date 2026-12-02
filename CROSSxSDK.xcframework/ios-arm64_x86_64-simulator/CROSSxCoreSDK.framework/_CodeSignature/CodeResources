@@ -14,7 +14,7 @@
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		N0lEMe8D4i6iSVcdZfFXBpR3Uuk=
+		fkThbpbgW8XIzRid9X7tjzZCBEs=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		T7D89fIG7ZVoFbjbAN5dqZzQpOA=
+		XnAWifE/8yf1ICTOHwDPLyxY8Rs=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Mpuhp1GGfDjcBgRRDWDfVeTFrqw=
+		784sXux3ghdwZv7wJPEYTrtmvbg=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		N0lEMe8D4i6iSVcdZfFXBpR3Uuk=
+		fkThbpbgW8XIzRid9X7tjzZCBEs=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		iiD7zxprqdzjDxlyfHIHSAUtWZ0=
+		wgkhlCt/JIX+xex9cc4vRG20qU8=
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		IR+VDyijf1dv1KjlQAIqdZIl8L4=
+		tuw+WcYszW6Pt2OuMQ7zb89cKkU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aqI7l6yzAQmyLQlV57qGmBtavDgZ6HsY93tUiENUMsc=
+			IsgU4t0iVwgoqkhxegNHto0WK8PXQ3BFpFSB3EnjEGQ=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -84,7 +84,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ySHkzTM4t9ZO7NufefHPhL99UKNAL+wFXsTSKCengEU=
+			XO4Kbh162rkslUvocZD3//2xyIlF9oikBT7UP8j8cow=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			IqVzkXUuP27GifLHUZOiRFMLeD01CyOHORMsnBx8d3c=
+			M4hY/3Gn9UQzSsjSs2jT3319I/BN54ZhjabsWlRaTyE=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aqI7l6yzAQmyLQlV57qGmBtavDgZ6HsY93tUiENUMsc=
+			IsgU4t0iVwgoqkhxegNHto0WK8PXQ3BFpFSB3EnjEGQ=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -119,7 +119,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			TuN0CeU4f4/185w/eyhCo8iqinfXSOHAGh66aSQU78o=
+			SBD9VRw06UI5MUUzoasLaVuRfAHU2WW/BcRDz24VLzQ=
 			</data>
 		</dict>
 		<key>Modules/CROSSxCoreSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lw34rbPJXeRe06FrrAoN/+I8qjXMoO/WqxRPjJn85TI=
+			9vSdzLuDx3d1vfGQq9lkOKmzccNo9D8OIjqEO37qMrg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+### Changed
+- **1.0 백업 회원 `v1` 가져오기의 기대 주소** (DEV2TF-3246) — 1.0 데이터가 있는 기기(백업 · 로컬)에서 앱이 `deviceWalletAddress` 를 넘기면
+  `v1` 가져오기 요청에 그 주소를 `expected_address` 로 싣는다(1.0 데이터는 서버 백업을 기기로 받아 쓰므로 같은 지갑).
+  서버는 `v1` 완료 때 대조한다(cross-wallet-native 결정 0008, 2026-11-27 서버 코드 확인) — 새 PIN · 복구 PIN 입력 뒤 거절되며 복구 PIN 시도 1회가 쌓인다.
+  1.0 가져오기가 받은 `409 SOURCE_MISMATCH` 뒤 다시 읽어도 `v1` 이면 다시 가져오지 않고 `legacyMigrationStopped(.accountMismatch)`
+  (2.0 가져오기의 409 뒤 `v1` 은 1.0 가져오기로 — Android 와 같음). 서버 비교는 대소문자를 무시한다(`EqualFold`). 서버가 복구 PIN 확인 뒤 주소를 대조하므로, 다른 계정이 기기 계정의 복구 PIN 을 넣으면 불일치가 아니라 복구 PIN 오류로 끝난다.
+  주소를 넘기지 않으면 지금과 같다. 요구사항: `context/features/legacy-import.md` AC-10 · AC-22
+
 ### Added
 - **기존 지갑 가져오기 — 기기 지갑과 다른 원아이디 계정 판정** (DEV2TF-3246) — `createWallet(migrateAutomatically:legacyV1:deviceWalletAddress:)`.
   호스트 앱이 기기에 남은 기존 지갑(2.x · 1.0)의 주 주소를 넘기면, 로그인한 원아이디 계정의 지갑이 그 주소가 아닐 때 PIN · 서버 변경 전에
