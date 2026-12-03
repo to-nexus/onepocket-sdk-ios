@@ -1728,6 +1728,7 @@ public struct ONEpocketOneWalletPrivateOperations : Swift::Sendable {
   public let exportMnemonic: @Sendable (_ pin: Swift::String) async throws -> Swift::String
   public let exportPrivateKey: @Sendable (_ pin: Swift::String, _ index: Swift::Int) async throws -> Swift::String
   public let deleteWallet: @Sendable (_ pin: Swift::String) async throws -> Swift::Void
+  public let withdrawAccount: @Sendable (_ pin: Swift::String) async throws -> Swift::Void
   public let withSigningPin: @Sendable (_ request: CROSSxCoreSDK::ONEpocketOneWalletSigningRequest, _ operation: @escaping @Sendable (_ pin: Swift::String) async throws -> any Swift::Sendable) async throws -> any Swift::Sendable
 }
 extension CROSSxCoreSDK::MigrationPresenter.CROSSxCoreSDK::PromptResult : Swift::Equatable {}

@@ -54091,6 +54091,75 @@
           },
           {
             "kind": "Var",
+            "name": "withdrawAccount",
+            "printedName": "withdrawAccount",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.String) async throws -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13CROSSxCoreSDK35ONEpocketOneWalletPrivateOperationsV15withdrawAccountyySSYaYbKcvp",
+            "mangledName": "$s13CROSSxCoreSDK35ONEpocketOneWalletPrivateOperationsV15withdrawAccountyySSYaYbKcvp",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) async throws -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13CROSSxCoreSDK35ONEpocketOneWalletPrivateOperationsV15withdrawAccountyySSYaYbKcvg",
+                "mangledName": "$s13CROSSxCoreSDK35ONEpocketOneWalletPrivateOperationsV15withdrawAccountyySSYaYbKcvg",
+                "moduleName": "CROSSxCoreSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "withSigningPin",
             "printedName": "withSigningPin",
             "children": [
@@ -57166,7 +57235,7 @@
       "kind": "StringLiteral",
       "offset": 449,
       "length": 15,
-      "value": "\"3.0.0-beta.12\""
+      "value": "\"3.0.0-beta.13\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",

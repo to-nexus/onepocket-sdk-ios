@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- **원아이디 모드 탈퇴에서 지갑을 지우지 않음** (GASPQA-6852) — Private SDK `withdraw()` 가 원아이디 세션이면 one-wallet 지갑을 영구 삭제하던 것을, PIN 확인 뒤 원아이디 로그아웃만 하도록 바꿨다(`ONEpocketOneWalletPrivateOperations.withdrawAccount`). 같은 원아이디 계정의 OSG 원포켓 지갑이 사라지던 결함. 원포켓 정책서 2.5, 결정 0012
+
 ### Added
 - **원아이디 세션에 이메일 · 로그인 수단** (DEV2TF-3262) — `ONEpocketOneIdSession` 에 `email: String` · `idType: String`(모르면 빈 문자열).
   이메일은 one-oauth 교환 응답 id_token 의 `email`(교환 scope 를 `openid profile email offline_access` 로), 없으면 ONE ID id_token 의 `email`.
