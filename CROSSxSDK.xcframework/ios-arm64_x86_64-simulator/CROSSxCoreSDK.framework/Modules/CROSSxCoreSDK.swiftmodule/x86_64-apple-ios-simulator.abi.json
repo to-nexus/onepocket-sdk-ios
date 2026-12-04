@@ -54811,9 +54811,23 @@
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletLegacyMigrationFlow.swift",
       "kind": "Array",
-      "offset": 3229,
+      "offset": 3400,
       "length": 6,
       "value": "[2, 4]"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletLegacyMigrationFlow.swift",
+      "kind": "BooleanLiteral",
+      "offset": 19488,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletLegacyMigrationFlow.swift",
+      "kind": "BooleanLiteral",
+      "offset": 20274,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletAuthzKeyManager.swift",
@@ -57235,7 +57249,7 @@
       "kind": "StringLiteral",
       "offset": 449,
       "length": 15,
-      "value": "\"3.0.0-beta.13\""
+      "value": "\"3.0.0-beta.14\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",

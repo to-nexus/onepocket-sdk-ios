@@ -3,7 +3,8 @@
 ## [Unreleased]
 
 ### Fixed
-- **원아이디 모드 탈퇴에서 지갑을 지우지 않음** (GASPQA-6852) — Private SDK `withdraw()` 가 원아이디 세션이면 one-wallet 지갑을 영구 삭제하던 것을, PIN 확인 뒤 원아이디 로그아웃만 하도록 바꿨다(`ONEpocketOneWalletPrivateOperations.withdrawAccount`). 같은 원아이디 계정의 OSG 원포켓 지갑이 사라지던 결함. 원포켓 정책서 2.5, 결정 0012
+- **기존 지갑 가져오기 `429` 에 다시 시도할 시각** (DEV2TF-3292) — 지갑 API `429` 본문에 `retry_after`(초)가 있으면 `LegacyMigrationStopReason.pinLocked(until: 지금 + retry_after)` 로 멈춘다(전에는 시각 없는 `.retryLater` → 앱이 "Too many attempts" 만 안내). 값이 없으면 그대로 `.retryLater`. 공개 API 변경 없음, one-wallet-api v0.7.38 부터. 요구사항 `legacy-import.md` AC-15
+- **원아이디 모드 탈퇴에서 SDK 가 지갑 삭제를 보내지 않음** (GASPQA-6852) — Private SDK `withdraw()` 가 원아이디 세션이면 `DELETE /wallets/{addr}` 로 대표 지갑을 직접 지우던 것을, PIN 확인 뒤 원아이디 로그아웃만 하도록 바꿨다(`ONEpocketOneWalletPrivateOperations.withdrawAccount`). 탈퇴 때 지갑 삭제는 정책이며 원포켓 서버 탈퇴 처리가 3.0 지갑 전부와 구 원본을 지운다(서버 ADR-0050). 결정 0012
 
 ### Added
 - **원아이디 세션에 이메일 · 로그인 수단** (DEV2TF-3262) — `ONEpocketOneIdSession` 에 `email: String` · `idType: String`(모르면 빈 문자열).
