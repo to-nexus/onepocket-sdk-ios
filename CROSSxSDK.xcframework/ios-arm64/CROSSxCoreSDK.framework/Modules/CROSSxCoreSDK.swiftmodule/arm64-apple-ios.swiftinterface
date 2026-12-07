@@ -324,6 +324,9 @@ public enum L10n {
     get
   }
   public static func errorLegacyMigrationStopped(_ reason: CROSSxCoreSDK::LegacyMigrationStopReason) -> Swift::String
+  public static var errorWithdrawalIncomplete: Swift::String {
+    get
+  }
   public static var errorOneIdTermsNotAgreed: Swift::String {
     get
   }
@@ -1019,6 +1022,7 @@ public enum ONEpocketError : Foundation::LocalizedError, Swift::Sendable {
   case oneIdSessionInvalid
   case countryBlocked
   case legacyMigrationStopped(CROSSxCoreSDK::LegacyMigrationStopReason)
+  case withdrawalIncomplete(remainingWallets: [Swift::String])
   public var errorDescription: Swift::String? {
     get
   }
@@ -1055,6 +1059,48 @@ public enum LegacyMigrationStopReason : Swift::Sendable, Swift::Equatable {
     get
   }
   public static func == (a: CROSSxCoreSDK::LegacyMigrationStopReason, b: CROSSxCoreSDK::LegacyMigrationStopReason) -> Swift::Bool
+}
+public struct WithdrawalResult : Swift::Sendable, Swift::Equatable {
+  public let legacy: CROSSxCoreSDK::LegacyWithdrawalOutcome
+  public let walletsDeleted: Swift::Int
+  public let extraPinPrompts: Swift::Int
+  public init(legacy: CROSSxCoreSDK::LegacyWithdrawalOutcome, walletsDeleted: Swift::Int, extraPinPrompts: Swift::Int = 0)
+  public static let notApplicable: CROSSxCoreSDK::WithdrawalResult
+  public static func == (a: CROSSxCoreSDK::WithdrawalResult, b: CROSSxCoreSDK::WithdrawalResult) -> Swift::Bool
+}
+public enum LegacyWithdrawalOutcome : Swift::Sendable, Swift::Equatable {
+  case deleted
+  case noAccount
+  case skipped(CROSSxCoreSDK::LegacyWithdrawalSkipReason)
+  case notApplicable
+  public var code: Swift::String {
+    get
+  }
+  public var skipReason: CROSSxCoreSDK::LegacyWithdrawalSkipReason? {
+    get
+  }
+  public static func == (a: CROSSxCoreSDK::LegacyWithdrawalOutcome, b: CROSSxCoreSDK::LegacyWithdrawalOutcome) -> Swift::Bool
+}
+public enum LegacyWithdrawalSkipReason : Swift::String, Swift::Sendable, Swift::Equatable, Swift::CaseIterable {
+  case legacyPinCancelled
+  case legacyPinLocked
+  case support
+  case retryLater
+  case unavailable
+  case resultUnknown
+  case deletionIncomplete
+  public var code: Swift::String {
+    get
+  }
+  public init?(rawValue: Swift::String)
+  public typealias AllCases = [CROSSxCoreSDK::LegacyWithdrawalSkipReason]
+  public typealias RawValue = Swift::String
+  nonisolated public static var allCases: [CROSSxCoreSDK::LegacyWithdrawalSkipReason] {
+    get
+  }
+  public var rawValue: Swift::String {
+    get
+  }
 }
 public struct EvmTransactionRequest : Swift::Sendable {
   public let from: Swift::String
@@ -1728,7 +1774,7 @@ public struct ONEpocketOneWalletPrivateOperations : Swift::Sendable {
   public let exportMnemonic: @Sendable (_ pin: Swift::String) async throws -> Swift::String
   public let exportPrivateKey: @Sendable (_ pin: Swift::String, _ index: Swift::Int) async throws -> Swift::String
   public let deleteWallet: @Sendable (_ pin: Swift::String) async throws -> Swift::Void
-  public let withdrawAccount: @Sendable (_ pin: Swift::String) async throws -> Swift::Void
+  public let withdraw: @Sendable () async throws -> CROSSxCoreSDK::WithdrawalResult
   public let withSigningPin: @Sendable (_ request: CROSSxCoreSDK::ONEpocketOneWalletSigningRequest, _ operation: @escaping @Sendable (_ pin: Swift::String) async throws -> any Swift::Sendable) async throws -> any Swift::Sendable
 }
 extension CROSSxCoreSDK::MigrationPresenter.CROSSxCoreSDK::PromptResult : Swift::Equatable {}
@@ -1741,6 +1787,8 @@ extension CROSSxCoreSDK::HTTPMethod : Swift::RawRepresentable {}
 extension CROSSxCoreSDK::SDKSignInProvider : Swift::Hashable {}
 extension CROSSxCoreSDK::LegacyV1DeviceState : Swift::Hashable {}
 extension CROSSxCoreSDK::LegacyV1DeviceState : Swift::RawRepresentable {}
+extension CROSSxCoreSDK::LegacyWithdrawalSkipReason : Swift::Hashable {}
+extension CROSSxCoreSDK::LegacyWithdrawalSkipReason : Swift::RawRepresentable {}
 extension CROSSxCoreSDK::PrepareAction : Swift::Equatable {}
 extension CROSSxCoreSDK::PrepareAction : Swift::Hashable {}
 extension CROSSxCoreSDK::PrepareAction : Swift::RawRepresentable {}

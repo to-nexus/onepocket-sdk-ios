@@ -236,3 +236,13 @@
 "legacy_import.create_warning.message" = "If you create a new wallet, you won't be able to bring over a previous wallet later.";
 "legacy_import.create_warning.confirm" = "Create";
 "legacy_import.recovery_pin.invalid" = "Enter your 4-digit recovery PIN.";
+
+/* 원아이디 모드 탈퇴 (GASPQA-6852) */
+"withdrawal.pin.wallet_title" = "Enter ONEpocket wallet PIN";
+"withdrawal.pin.wallet_subtitle" = "Enter your ONEpocket wallet PIN to delete your wallet account.";
+"withdrawal.pin.legacy_title" = "Enter CROSSx wallet PIN (2.0)";
+"withdrawal.pin.legacy_subtitle" = "Your CROSSx (2.0) wallet will also be deleted. Enter the PIN you used for your CROSSx wallet. If you don't know this PIN, close this screen to continue. Your CROSSx 2.0 wallet can be deleted through customer support.";
+"withdrawal.pin.other_wallet_title" = "Enter wallet PIN";
+"withdrawal.pin.other_wallet_subtitle" = "%1$@ uses a different PIN. Enter the PIN for %1$@.";
+"withdrawal.pin.wallet_label" = "Wallet %d";
+"error.crossx.withdrawal.incomplete" = "Some of your ONEpocket wallets could not be deleted. Please try again.";

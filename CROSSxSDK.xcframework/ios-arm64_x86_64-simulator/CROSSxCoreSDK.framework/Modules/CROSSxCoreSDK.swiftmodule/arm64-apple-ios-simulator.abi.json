@@ -4520,6 +4520,48 @@
           },
           {
             "kind": "Var",
+            "name": "errorWithdrawalIncomplete",
+            "printedName": "errorWithdrawalIncomplete",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13CROSSxCoreSDK4L10nO25errorWithdrawalIncompleteSSvpZ",
+            "mangledName": "$s13CROSSxCoreSDK4L10nO25errorWithdrawalIncompleteSSvpZ",
+            "moduleName": "CROSSxCoreSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13CROSSxCoreSDK4L10nO25errorWithdrawalIncompleteSSvgZ",
+                "mangledName": "$s13CROSSxCoreSDK4L10nO25errorWithdrawalIncompleteSSvgZ",
+                "moduleName": "CROSSxCoreSDK",
+                "static": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "errorOneIdTermsNotAgreed",
             "printedName": "errorOneIdTermsNotAgreed",
             "children": [
@@ -8924,6 +8966,13 @@
         "kind": "Import",
         "name": "CryptoKit",
         "printedName": "CryptoKit",
+        "declKind": "Import",
+        "moduleName": "CROSSxCoreSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
         "declKind": "Import",
         "moduleName": "CROSSxCoreSDK"
       },
@@ -28170,6 +28219,74 @@
           },
           {
             "kind": "Var",
+            "name": "withdrawalIncomplete",
+            "printedName": "withdrawalIncomplete",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CROSSxCoreSDK.ONEpocketError.Type) -> ([Swift.String]) -> CROSSxCoreSDK.ONEpocketError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "([Swift.String]) -> CROSSxCoreSDK.ONEpocketError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ONEpocketError",
+                        "printedName": "CROSSxCoreSDK.ONEpocketError",
+                        "usr": "s:13CROSSxCoreSDK14ONEpocketErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(remainingWallets: [Swift.String])",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Array",
+                            "printedName": "[Swift.String]",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              }
+                            ],
+                            "usr": "s:Sa"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CROSSxCoreSDK.ONEpocketError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ONEpocketError",
+                        "printedName": "CROSSxCoreSDK.ONEpocketError",
+                        "usr": "s:13CROSSxCoreSDK14ONEpocketErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13CROSSxCoreSDK14ONEpocketErrorO20withdrawalIncompleteyACSaySSG_tcACmF",
+            "mangledName": "$s13CROSSxCoreSDK14ONEpocketErrorO20withdrawalIncompleteyACSaySSG_tcACmF",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "errorDescription",
             "printedName": "errorDescription",
             "children": [
@@ -29089,6 +29206,1239 @@
             "printedName": "SendableMetatype",
             "usr": "s:s16SendableMetatypeP",
             "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CROSSxCoreSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "WithdrawalResult",
+        "printedName": "WithdrawalResult",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "legacy",
+            "printedName": "legacy",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LegacyWithdrawalOutcome",
+                "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13CROSSxCoreSDK16WithdrawalResultV6legacyAA06LegacyD7OutcomeOvp",
+            "mangledName": "$s13CROSSxCoreSDK16WithdrawalResultV6legacyAA06LegacyD7OutcomeOvp",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LegacyWithdrawalOutcome",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                    "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13CROSSxCoreSDK16WithdrawalResultV6legacyAA06LegacyD7OutcomeOvg",
+                "mangledName": "$s13CROSSxCoreSDK16WithdrawalResultV6legacyAA06LegacyD7OutcomeOvg",
+                "moduleName": "CROSSxCoreSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "walletsDeleted",
+            "printedName": "walletsDeleted",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13CROSSxCoreSDK16WithdrawalResultV14walletsDeletedSivp",
+            "mangledName": "$s13CROSSxCoreSDK16WithdrawalResultV14walletsDeletedSivp",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13CROSSxCoreSDK16WithdrawalResultV14walletsDeletedSivg",
+                "mangledName": "$s13CROSSxCoreSDK16WithdrawalResultV14walletsDeletedSivg",
+                "moduleName": "CROSSxCoreSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "extraPinPrompts",
+            "printedName": "extraPinPrompts",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13CROSSxCoreSDK16WithdrawalResultV15extraPinPromptsSivp",
+            "mangledName": "$s13CROSSxCoreSDK16WithdrawalResultV15extraPinPromptsSivp",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13CROSSxCoreSDK16WithdrawalResultV15extraPinPromptsSivg",
+                "mangledName": "$s13CROSSxCoreSDK16WithdrawalResultV15extraPinPromptsSivg",
+                "moduleName": "CROSSxCoreSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(legacy:walletsDeleted:extraPinPrompts:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WithdrawalResult",
+                "printedName": "CROSSxCoreSDK.WithdrawalResult",
+                "usr": "s:13CROSSxCoreSDK16WithdrawalResultV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LegacyWithdrawalOutcome",
+                "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "hasDefaultArg": true,
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:13CROSSxCoreSDK16WithdrawalResultV6legacy14walletsDeleted15extraPinPromptsAcA06LegacyD7OutcomeO_S2itcfc",
+            "mangledName": "$s13CROSSxCoreSDK16WithdrawalResultV6legacy14walletsDeleted15extraPinPromptsAcA06LegacyD7OutcomeO_S2itcfc",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "notApplicable",
+            "printedName": "notApplicable",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WithdrawalResult",
+                "printedName": "CROSSxCoreSDK.WithdrawalResult",
+                "usr": "s:13CROSSxCoreSDK16WithdrawalResultV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13CROSSxCoreSDK16WithdrawalResultV13notApplicableACvpZ",
+            "mangledName": "$s13CROSSxCoreSDK16WithdrawalResultV13notApplicableACvpZ",
+            "moduleName": "CROSSxCoreSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WithdrawalResult",
+                    "printedName": "CROSSxCoreSDK.WithdrawalResult",
+                    "usr": "s:13CROSSxCoreSDK16WithdrawalResultV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13CROSSxCoreSDK16WithdrawalResultV13notApplicableACvgZ",
+                "mangledName": "$s13CROSSxCoreSDK16WithdrawalResultV13notApplicableACvgZ",
+                "moduleName": "CROSSxCoreSDK",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WithdrawalResult",
+                "printedName": "CROSSxCoreSDK.WithdrawalResult",
+                "usr": "s:13CROSSxCoreSDK16WithdrawalResultV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WithdrawalResult",
+                "printedName": "CROSSxCoreSDK.WithdrawalResult",
+                "usr": "s:13CROSSxCoreSDK16WithdrawalResultV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13CROSSxCoreSDK16WithdrawalResultV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s13CROSSxCoreSDK16WithdrawalResultV2eeoiySbAC_ACtFZ",
+            "moduleName": "CROSSxCoreSDK",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:13CROSSxCoreSDK16WithdrawalResultV",
+        "mangledName": "$s13CROSSxCoreSDK16WithdrawalResultV",
+        "moduleName": "CROSSxCoreSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LegacyWithdrawalOutcome",
+        "printedName": "LegacyWithdrawalOutcome",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "deleted",
+            "printedName": "deleted",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CROSSxCoreSDK.LegacyWithdrawalOutcome.Type) -> CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LegacyWithdrawalOutcome",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                    "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LegacyWithdrawalOutcome",
+                        "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                        "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO7deletedyA2CmF",
+            "mangledName": "$s13CROSSxCoreSDK23LegacyWithdrawalOutcomeO7deletedyA2CmF",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "noAccount",
+            "printedName": "noAccount",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CROSSxCoreSDK.LegacyWithdrawalOutcome.Type) -> CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LegacyWithdrawalOutcome",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                    "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LegacyWithdrawalOutcome",
+                        "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                        "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO9noAccountyA2CmF",
+            "mangledName": "$s13CROSSxCoreSDK23LegacyWithdrawalOutcomeO9noAccountyA2CmF",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "skipped",
+            "printedName": "skipped",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CROSSxCoreSDK.LegacyWithdrawalOutcome.Type) -> (CROSSxCoreSDK.LegacyWithdrawalSkipReason) -> CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(CROSSxCoreSDK.LegacyWithdrawalSkipReason) -> CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LegacyWithdrawalOutcome",
+                        "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                        "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LegacyWithdrawalSkipReason",
+                        "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                        "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LegacyWithdrawalOutcome",
+                        "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                        "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO7skippedyAcA0dE10SkipReasonOcACmF",
+            "mangledName": "$s13CROSSxCoreSDK23LegacyWithdrawalOutcomeO7skippedyAcA0dE10SkipReasonOcACmF",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "notApplicable",
+            "printedName": "notApplicable",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CROSSxCoreSDK.LegacyWithdrawalOutcome.Type) -> CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LegacyWithdrawalOutcome",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                    "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LegacyWithdrawalOutcome",
+                        "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                        "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO13notApplicableyA2CmF",
+            "mangledName": "$s13CROSSxCoreSDK23LegacyWithdrawalOutcomeO13notApplicableyA2CmF",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "code",
+            "printedName": "code",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO4codeSSvp",
+            "mangledName": "$s13CROSSxCoreSDK23LegacyWithdrawalOutcomeO4codeSSvp",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO4codeSSvg",
+                "mangledName": "$s13CROSSxCoreSDK23LegacyWithdrawalOutcomeO4codeSSvg",
+                "moduleName": "CROSSxCoreSDK",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "skipReason",
+            "printedName": "skipReason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LegacyWithdrawalSkipReason",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                    "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO10skipReasonAA0de4SkipH0OSgvp",
+            "mangledName": "$s13CROSSxCoreSDK23LegacyWithdrawalOutcomeO10skipReasonAA0de4SkipH0OSgvp",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LegacyWithdrawalSkipReason",
+                        "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                        "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO10skipReasonAA0de4SkipH0OSgvg",
+                "mangledName": "$s13CROSSxCoreSDK23LegacyWithdrawalOutcomeO10skipReasonAA0de4SkipH0OSgvg",
+                "moduleName": "CROSSxCoreSDK",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LegacyWithdrawalOutcome",
+                "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LegacyWithdrawalOutcome",
+                "printedName": "CROSSxCoreSDK.LegacyWithdrawalOutcome",
+                "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s13CROSSxCoreSDK23LegacyWithdrawalOutcomeO2eeoiySbAC_ACtFZ",
+            "moduleName": "CROSSxCoreSDK",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:13CROSSxCoreSDK23LegacyWithdrawalOutcomeO",
+        "mangledName": "$s13CROSSxCoreSDK23LegacyWithdrawalOutcomeO",
+        "moduleName": "CROSSxCoreSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LegacyWithdrawalSkipReason",
+        "printedName": "LegacyWithdrawalSkipReason",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "legacyPinCancelled",
+            "printedName": "legacyPinCancelled",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CROSSxCoreSDK.LegacyWithdrawalSkipReason.Type) -> CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LegacyWithdrawalSkipReason",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                    "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LegacyWithdrawalSkipReason",
+                        "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                        "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO18legacyPinCancelledyA2CmF",
+            "mangledName": "$s13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO18legacyPinCancelledyA2CmF",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "legacyPinLocked",
+            "printedName": "legacyPinLocked",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CROSSxCoreSDK.LegacyWithdrawalSkipReason.Type) -> CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LegacyWithdrawalSkipReason",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                    "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LegacyWithdrawalSkipReason",
+                        "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                        "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO15legacyPinLockedyA2CmF",
+            "mangledName": "$s13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO15legacyPinLockedyA2CmF",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "support",
+            "printedName": "support",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CROSSxCoreSDK.LegacyWithdrawalSkipReason.Type) -> CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LegacyWithdrawalSkipReason",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                    "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LegacyWithdrawalSkipReason",
+                        "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                        "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO7supportyA2CmF",
+            "mangledName": "$s13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO7supportyA2CmF",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "retryLater",
+            "printedName": "retryLater",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CROSSxCoreSDK.LegacyWithdrawalSkipReason.Type) -> CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LegacyWithdrawalSkipReason",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                    "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LegacyWithdrawalSkipReason",
+                        "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                        "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO10retryLateryA2CmF",
+            "mangledName": "$s13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO10retryLateryA2CmF",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "unavailable",
+            "printedName": "unavailable",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CROSSxCoreSDK.LegacyWithdrawalSkipReason.Type) -> CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LegacyWithdrawalSkipReason",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                    "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LegacyWithdrawalSkipReason",
+                        "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                        "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO11unavailableyA2CmF",
+            "mangledName": "$s13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO11unavailableyA2CmF",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "resultUnknown",
+            "printedName": "resultUnknown",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CROSSxCoreSDK.LegacyWithdrawalSkipReason.Type) -> CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LegacyWithdrawalSkipReason",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                    "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LegacyWithdrawalSkipReason",
+                        "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                        "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO13resultUnknownyA2CmF",
+            "mangledName": "$s13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO13resultUnknownyA2CmF",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "deletionIncomplete",
+            "printedName": "deletionIncomplete",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CROSSxCoreSDK.LegacyWithdrawalSkipReason.Type) -> CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LegacyWithdrawalSkipReason",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                    "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LegacyWithdrawalSkipReason",
+                        "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                        "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO18deletionIncompleteyA2CmF",
+            "mangledName": "$s13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO18deletionIncompleteyA2CmF",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "code",
+            "printedName": "code",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO4codeSSvp",
+            "mangledName": "$s13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO4codeSSvp",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO4codeSSvg",
+                "mangledName": "$s13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO4codeSSvg",
+                "moduleName": "CROSSxCoreSDK",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LegacyWithdrawalSkipReason",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                    "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO8rawValueACSgSS_tcfc",
+            "mangledName": "$s13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO8rawValueACSgSS_tcfc",
+            "moduleName": "CROSSxCoreSDK",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO8rawValueSSvp",
+            "mangledName": "$s13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO8rawValueSSvp",
+            "moduleName": "CROSSxCoreSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO8rawValueSSvg",
+                "mangledName": "$s13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO8rawValueSSvg",
+                "moduleName": "CROSSxCoreSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[CROSSxCoreSDK.LegacyWithdrawalSkipReason]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LegacyWithdrawalSkipReason",
+                    "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                    "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO8allCasesSayACGvpZ",
+            "mangledName": "$s13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO8allCasesSayACGvpZ",
+            "moduleName": "CROSSxCoreSDK",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[CROSSxCoreSDK.LegacyWithdrawalSkipReason]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LegacyWithdrawalSkipReason",
+                        "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                        "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO8allCasesSayACGvgZ",
+                "mangledName": "$s13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO8allCasesSayACGvgZ",
+                "moduleName": "CROSSxCoreSDK",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO",
+        "mangledName": "$s13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO",
+        "moduleName": "CROSSxCoreSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[CROSSxCoreSDK.LegacyWithdrawalSkipReason]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LegacyWithdrawalSkipReason",
+                        "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                        "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -54091,31 +55441,31 @@
           },
           {
             "kind": "Var",
-            "name": "withdrawAccount",
-            "printedName": "withdrawAccount",
+            "name": "withdraw",
+            "printedName": "withdraw",
             "children": [
               {
                 "kind": "TypeFunc",
                 "name": "Function",
-                "printedName": "(Swift.String) async throws -> ()",
+                "printedName": "() async throws -> CROSSxCoreSDK.WithdrawalResult",
                 "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WithdrawalResult",
+                    "printedName": "CROSSxCoreSDK.WithdrawalResult",
+                    "usr": "s:13CROSSxCoreSDK16WithdrawalResultV"
+                  },
                   {
                     "kind": "TypeNominal",
                     "name": "Void",
                     "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
                   }
                 ]
               }
             ],
             "declKind": "Var",
-            "usr": "s:13CROSSxCoreSDK35ONEpocketOneWalletPrivateOperationsV15withdrawAccountyySSYaYbKcvp",
-            "mangledName": "$s13CROSSxCoreSDK35ONEpocketOneWalletPrivateOperationsV15withdrawAccountyySSYaYbKcvp",
+            "usr": "s:13CROSSxCoreSDK35ONEpocketOneWalletPrivateOperationsV8withdrawAA16WithdrawalResultVyYaYbKcvp",
+            "mangledName": "$s13CROSSxCoreSDK35ONEpocketOneWalletPrivateOperationsV8withdrawAA16WithdrawalResultVyYaYbKcvp",
             "moduleName": "CROSSxCoreSDK",
             "declAttributes": [
               "HasStorage",
@@ -54133,25 +55483,25 @@
                   {
                     "kind": "TypeFunc",
                     "name": "Function",
-                    "printedName": "(Swift.String) async throws -> ()",
+                    "printedName": "() async throws -> CROSSxCoreSDK.WithdrawalResult",
                     "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "WithdrawalResult",
+                        "printedName": "CROSSxCoreSDK.WithdrawalResult",
+                        "usr": "s:13CROSSxCoreSDK16WithdrawalResultV"
+                      },
                       {
                         "kind": "TypeNominal",
                         "name": "Void",
                         "printedName": "()"
-                      },
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
                       }
                     ]
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:13CROSSxCoreSDK35ONEpocketOneWalletPrivateOperationsV15withdrawAccountyySSYaYbKcvg",
-                "mangledName": "$s13CROSSxCoreSDK35ONEpocketOneWalletPrivateOperationsV15withdrawAccountyySSYaYbKcvg",
+                "usr": "s:13CROSSxCoreSDK35ONEpocketOneWalletPrivateOperationsV8withdrawAA16WithdrawalResultVyYaYbKcvg",
+                "mangledName": "$s13CROSSxCoreSDK35ONEpocketOneWalletPrivateOperationsV8withdrawAA16WithdrawalResultVyYaYbKcvg",
                 "moduleName": "CROSSxCoreSDK",
                 "implicit": true,
                 "accessorKind": "get"
@@ -54762,42 +56112,42 @@
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletApiClient.swift",
       "kind": "StringLiteral",
-      "offset": 7921,
+      "offset": 8544,
       "length": 14,
       "value": "\"\/attestation\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletApiClient.swift",
       "kind": "StringLiteral",
-      "offset": 8111,
+      "offset": 8734,
       "length": 41,
       "value": "\"attestation has no recipient_public_key\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletApiClient.swift",
       "kind": "IntegerLiteral",
-      "offset": 8191,
+      "offset": 8814,
       "length": 2,
       "value": "65"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletApiClient.swift",
       "kind": "IntegerLiteral",
-      "offset": 8208,
+      "offset": 8831,
       "length": 4,
       "value": "0x04"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletApiClient.swift",
       "kind": "StringLiteral",
-      "offset": 8354,
+      "offset": 8977,
       "length": 65,
       "value": "\"recipient_public_key must be SEC1 uncompressed P-256 (65 bytes)\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletApiClient.swift",
       "kind": "BooleanLiteral",
-      "offset": 8965,
+      "offset": 9588,
       "length": 5,
       "value": "false"
     },
@@ -54826,6 +56176,104 @@
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletLegacyMigrationFlow.swift",
       "kind": "BooleanLiteral",
       "offset": 20274,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3718,
+      "length": 13,
+      "value": "1000000000"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4107,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
+      "kind": "Dictionary",
+      "offset": 33865,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
+      "kind": "Array",
+      "offset": 33908,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
+      "kind": "Array",
+      "offset": 33949,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
+      "kind": "Array",
+      "offset": 33990,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
+      "kind": "BooleanLiteral",
+      "offset": 35792,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
+      "kind": "BooleanLiteral",
+      "offset": 35839,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
+      "kind": "BooleanLiteral",
+      "offset": 35883,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
+      "kind": "BooleanLiteral",
+      "offset": 35928,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
+      "kind": "BooleanLiteral",
+      "offset": 35967,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
+      "kind": "BooleanLiteral",
+      "offset": 36013,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
+      "kind": "BooleanLiteral",
+      "offset": 36059,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
+      "kind": "BooleanLiteral",
+      "offset": 36102,
       "length": 5,
       "value": "false"
     },
@@ -54951,93 +56399,121 @@
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
       "kind": "StringLiteral",
-      "offset": 30322,
+      "offset": 31006,
       "length": 27,
       "value": "\"I agree to delete my data\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
       "kind": "IntegerLiteral",
-      "offset": 33872,
+      "offset": 34556,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
       "kind": "StringLiteral",
-      "offset": 47815,
+      "offset": 48499,
       "length": 15,
       "value": "\"ignore_backup\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
       "kind": "StringLiteral",
-      "offset": 48083,
+      "offset": 48767,
       "length": 10,
       "value": "\"chain_id\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
       "kind": "StringLiteral",
-      "offset": 48338,
+      "offset": 49022,
       "length": 10,
       "value": "\"chain_id\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
       "kind": "StringLiteral",
-      "offset": 48883,
+      "offset": 49567,
       "length": 10,
       "value": "\"has_more\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
       "kind": "StringLiteral",
-      "offset": 49151,
+      "offset": 49835,
       "length": 11,
       "value": "\"signed_tx\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
       "kind": "StringLiteral",
-      "offset": 49185,
+      "offset": 49869,
       "length": 9,
       "value": "\"tx_hash\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
       "kind": "StringLiteral",
-      "offset": 49341,
+      "offset": 50025,
       "length": 9,
       "value": "\"tx_hash\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
       "kind": "StringLiteral",
-      "offset": 49665,
+      "offset": 50349,
       "length": 17,
       "value": "\"sealed_mnemonic\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
       "kind": "StringLiteral",
-      "offset": 49913,
+      "offset": 50597,
       "length": 20,
       "value": "\"sealed_private_key\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
       "kind": "StringLiteral",
-      "offset": 50170,
+      "offset": 50854,
       "length": 20,
       "value": "\"remaining_attempts\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
       "kind": "StringLiteral",
-      "offset": 53223,
+      "offset": 53907,
       "length": 10,
       "value": "\"claim_id\""
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
+      "kind": "StringLiteral",
+      "offset": 61935,
+      "length": 10,
+      "value": "\"claim_id\""
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
+      "kind": "StringLiteral",
+      "offset": 61975,
+      "length": 16,
+      "value": "\"wallet_address\""
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
+      "kind": "StringLiteral",
+      "offset": 62055,
+      "length": 21,
+      "value": "\"legacy_pin_envelope\""
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletRepositoryAdapter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 63447,
+      "length": 3,
+      "value": "330"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/WalletRepositoryRouter.swift",
@@ -55483,42 +56959,42 @@
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/Password\/PasswordInputView.swift",
       "kind": "StringLiteral",
-      "offset": 3759,
+      "offset": 3993,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/Password\/PasswordInputView.swift",
       "kind": "IntegerLiteral",
-      "offset": 4245,
+      "offset": 4479,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/Password\/PasswordInputView.swift",
       "kind": "Array",
-      "offset": 12221,
+      "offset": 12496,
       "length": 75,
       "value": "[\"1\", \"2\", \"3\", \"4\", \"5\", \"6\", \"7\", \"8\", \"9\"]"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/Password\/PasswordInputView.swift",
       "kind": "IntegerLiteral",
-      "offset": 12372,
+      "offset": 12647,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/Password\/PasswordInputView.swift",
       "kind": "IntegerLiteral",
-      "offset": 12383,
+      "offset": 12658,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/Password\/PasswordPresenter.swift",
       "kind": "BooleanLiteral",
-      "offset": 15522,
+      "offset": 16134,
       "length": 5,
       "value": "false"
     },
@@ -56888,6 +58364,69 @@
       "value": "\"https:\/\/saigon-testnet.roninchain.com\/rpc\""
     },
     {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1034,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1389,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
+      "kind": "StringLiteral",
+      "offset": 2935,
+      "length": 22,
+      "value": "\"LEGACY_PIN_CANCELLED\""
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
+      "kind": "StringLiteral",
+      "offset": 3055,
+      "length": 19,
+      "value": "\"LEGACY_PIN_LOCKED\""
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
+      "kind": "StringLiteral",
+      "offset": 3234,
+      "length": 9,
+      "value": "\"SUPPORT\""
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
+      "kind": "StringLiteral",
+      "offset": 3352,
+      "length": 13,
+      "value": "\"RETRY_LATER\""
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
+      "kind": "StringLiteral",
+      "offset": 3507,
+      "length": 13,
+      "value": "\"UNAVAILABLE\""
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
+      "kind": "StringLiteral",
+      "offset": 3684,
+      "length": 23,
+      "value": "\"LEGACY_RESULT_UNKNOWN\""
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
+      "kind": "StringLiteral",
+      "offset": 3841,
+      "length": 28,
+      "value": "\"LEGACY_DELETION_INCOMPLETE\""
+    },
+    {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/HMACKeyHolder.swift",
       "kind": "StringLiteral",
       "offset": 864,
@@ -57249,7 +58788,7 @@
       "kind": "StringLiteral",
       "offset": 449,
       "length": 15,
-      "value": "\"3.0.0-beta.14\""
+      "value": "\"3.0.0-beta.15\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
@@ -57310,203 +58849,203 @@
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "Array",
-      "offset": 18809,
+      "offset": 19160,
       "length": 12,
       "value": "[1007, 1008]"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "Array",
-      "offset": 18944,
+      "offset": 19295,
       "length": 16,
       "value": "[100, 101, 1001]"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 22440,
+      "offset": 22791,
       "length": 44,
       "value": "\"https:\/\/wallet-server.crosstoken.io\/api\/v2\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 23082,
+      "offset": 23433,
       "length": 4,
       "value": "\", \""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 23107,
+      "offset": 23458,
       "length": 68,
       "value": "\"ONE ID login is not configured. Add the ONE ID keys to Info.plist.\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 38364,
+      "offset": 39296,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 56053,
+      "offset": 56985,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 58735,
+      "offset": 59667,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 67908,
+      "offset": 68840,
       "length": 12,
       "value": "\"0x3B9ACA00\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 67993,
+      "offset": 68925,
       "length": 12,
       "value": "\"0x77359400\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 82391,
+      "offset": 83323,
       "length": 6,
       "value": "30000"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 82429,
+      "offset": 83361,
       "length": 5,
       "value": "1000"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 83674,
+      "offset": 84606,
       "length": 9,
       "value": "\"Account\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 85414,
+      "offset": 86346,
       "length": 9,
       "value": "\"Account\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 86693,
+      "offset": 87625,
       "length": 9,
       "value": "\"Account\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 88502,
+      "offset": 89434,
       "length": 9,
       "value": "\"Account\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 89449,
+      "offset": 90381,
       "length": 9,
       "value": "\"Account\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 92339,
+      "offset": 93271,
       "length": 8,
       "value": "\"latest\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 93461,
+      "offset": 94393,
       "length": 8,
       "value": "\"latest\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 94827,
+      "offset": 95759,
       "length": 9,
       "value": "\"pending\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 98116,
+      "offset": 99048,
       "length": 22,
       "value": "\"eth_getBlockByNumber\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 98169,
+      "offset": 99101,
       "length": 8,
       "value": "\"latest\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 98186,
+      "offset": 99118,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 98365,
+      "offset": 99297,
       "length": 59,
       "value": "\"getBaseFeePerGas failed: [\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 98405,
+      "offset": 99337,
       "length": 1,
       "value": "\"] \""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 98423,
+      "offset": 99355,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "StringLiteral",
-      "offset": 98539,
+      "offset": 99471,
       "length": 37,
       "value": "\"getBaseFeePerGas returned no result\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 102779,
+      "offset": 103711,
       "length": 6,
       "value": "30000"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 102817,
+      "offset": 103749,
       "length": 5,
       "value": "1000"
     },
