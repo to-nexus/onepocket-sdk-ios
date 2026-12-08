@@ -221,8 +221,9 @@
 "error.crossx.legacy_migration.pin_locked" = "기존 PIN 이 잠겼습니다.";
 "error.crossx.legacy_migration.pin_locked_until" = "기존 PIN 이 잠겼습니다. %@ 이후에 다시 시도해 주세요.";
 "error.crossx.legacy_migration.retry_later" = "문제가 생겼습니다. 잠시 뒤 다시 시도해 주세요.";
-"legacy_import.found.title" = "이미 원포켓 지갑이 있습니다";
-"legacy_import.found.v2_message" = "원포켓 지갑을 원아이디 계정에 연결할 뿐이며, 모든 것이 그대로 유지됩니다.";
+"legacy_import.found.title" = "지갑을 원아이디에 연결합니다";
+"legacy_import.found.v2_message" = "지갑과 자산은 안전합니다. 원포켓 지갑을 원아이디 계정에 연결할 뿐이며, 모든 것이 그대로 유지됩니다.";
+"legacy_import.found.v1_title" = "이미 원포켓 지갑이 있습니다";
 "legacy_import.found.v1_message" = "기존 지갑 백업을 찾았습니다. 새 6자리 PIN 을 설정한 뒤 4자리 복구 PIN 을 입력하세요. 복구 PIN 을 틀리면 기존 백업의 잠금 횟수에도 쌓입니다. 주소는 옮긴 뒤에 보여 드립니다.";
 "legacy_import.continue" = "계속";
 "legacy_import.cancel" = "취소";

@@ -221,8 +221,9 @@
 "error.crossx.legacy_migration.pin_locked" = "Your previous PIN is locked.";
 "error.crossx.legacy_migration.pin_locked_until" = "Your previous PIN is locked. Please try again after %@.";
 "error.crossx.legacy_migration.retry_later" = "Something went wrong. Please try again in a moment.";
-"legacy_import.found.title" = "You already have a ONEpocket";
-"legacy_import.found.v2_message" = "We are simply connecting your ONEpocket wallet to your ONEid account. Everything will stay exactly the same.";
+"legacy_import.found.title" = "Link Your Wallet to ONEid";
+"legacy_import.found.v2_message" = "Your wallet and assets are safe. We are simply connecting your ONEpocket wallet to your ONEid account. Everything will stay exactly the same.";
+"legacy_import.found.v1_title" = "You already have a ONEpocket";
 "legacy_import.found.v1_message" = "We found your existing wallet backup. Set a new 6-digit PIN, then enter your 4-digit recovery PIN. Wrong recovery PIN attempts also count toward the lock on your existing backup. Your address will be shown after the transfer.";
 "legacy_import.continue" = "Continue";
 "legacy_import.cancel" = "Cancel";

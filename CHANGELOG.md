@@ -3,6 +3,9 @@
 ## [Unreleased]
 
 ### Fixed
+- **기존 원포켓 회원 전환 확인 시트** (GASPQA-6855) — 2.0 가져오기 확인 시트를 정본 원포켓 시안(Figma node 40000076:29610)으로:
+  제목 「Link Your Wallet to ONEid」(20pt), 안내 「Your wallet and assets are safe. …」, 주 버튼 「Continue」. 주소 박스 · 체크 아이콘은 뺐다
+  (가져올 주소는 봉투 `expected_address` 에만 쓴다). 1.0 안내 · 찾지 못함 · 경고 · 완료 시트는 그대로. 공개 API 변경 없음
 - **기존 지갑 가져오기 `429` 에 다시 시도할 시각** (DEV2TF-3292) — 지갑 API `429` 본문에 `retry_after`(초)가 있으면 `LegacyMigrationStopReason.pinLocked(until: 지금 + retry_after)` 로 멈춘다(전에는 시각 없는 `.retryLater` → 앱이 "Too many attempts" 만 안내). 값이 없으면 그대로 `.retryLater`. 공개 API 변경 없음, one-wallet-api v0.7.38 부터. 요구사항 `legacy-import.md` AC-15
 - **원아이디 모드 탈퇴가 회원 데이터를 지움** (GASPQA-6852) — Private SDK `withdraw()` 가 원아이디 세션이면 SDK 가 구 1.0 · 2.0 원본(`POST /v1/wallets/legacy-deletions`, 응답 대기 330초) → 활성 3.0 지갑 전부(`DELETE /v1/wallets/{addr}`) → 원아이디 로그아웃 + 2.x 저장소 · 토큰 정리 순으로 지운다(서버 설계 DES-0033). 2.0 원본이 있으면 3.0 PIN → 2.0 PIN 을 차례로 묻는다(2.0 PIN 화면은 "닫으면 계속 진행, 2.0 지갑은 고객 지원으로 삭제"를 안내). **구 원본 단계의 실패는 탈퇴를 막지 않는다**(PO 결정) — 3.0 삭제를 계속하고 결과의 `legacy` 를 `skipped(reason)`(이유 코드 `LEGACY_PIN_CANCELLED` · `LEGACY_PIN_LOCKED` · `SUPPORT` · `RETRY_LATER` · `UNAVAILABLE` · `LEGACY_RESULT_UNKNOWN` · `LEGACY_DELETION_INCOMPLETE` — Android 와 같음)로 돌려준다. 남은 원본은 고객 지원. 3.0 지갑마다 PIN 이 다를 수 있어, 첫 PIN 이 맞지 않는 지갑은 지갑마다 「Enter wallet PIN」 화면(Wallet {n})으로 묻는다(같은 지갑에 같은 PIN 은 한 번만). 3.0 지갑이 남으면 로그아웃 없이 `withdrawalIncomplete(remainingWallets:)`(`WITHDRAWAL_INCOMPLETE`). **공개 API 변경**: `ONEpocketOneWalletPrivateOperations.withdrawAccount(pin)` 제거 → `withdraw()`(PIN 화면은 SDK 가 띄움), `ONEpocketPrivateSDK.withdraw()` 가 `@discardableResult WithdrawalResult`(`legacy: LegacyWithdrawalOutcome` · `walletsDeleted` · `extraPinPrompts`) 반환. 활성 지갑이 없으면 이전과 같이 PIN 확인 뒤 로그아웃만, 지갑이 하나도 없으면 PIN 없이 로그아웃만. 2.x 탈퇴는 그대로(`legacy == .notApplicable`). 결정 0013(0012 대체), 요구사항 `oneid-onewallet.md` AC-17 ~ 17g
 
