@@ -4562,6 +4562,49 @@
           },
           {
             "kind": "Var",
+            "name": "errorWithdrawalStopped",
+            "printedName": "errorWithdrawalStopped",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13CROSSxCoreSDK4L10nO22errorWithdrawalStoppedSSvpZ",
+            "mangledName": "$s13CROSSxCoreSDK4L10nO22errorWithdrawalStoppedSSvpZ",
+            "moduleName": "CROSSxCoreSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13CROSSxCoreSDK4L10nO22errorWithdrawalStoppedSSvgZ",
+                "mangledName": "$s13CROSSxCoreSDK4L10nO22errorWithdrawalStoppedSSvgZ",
+                "moduleName": "CROSSxCoreSDK",
+                "static": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "errorOneIdTermsNotAgreed",
             "printedName": "errorOneIdTermsNotAgreed",
             "children": [
@@ -9845,6 +9888,20 @@
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CROSSxCoreSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "CROSSxCoreSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "CROSSxCoreSDK"
       },
@@ -28287,6 +28344,66 @@
             "declKind": "EnumElement",
             "usr": "s:13CROSSxCoreSDK14ONEpocketErrorO20withdrawalIncompleteyACSaySSG_tcACmF",
             "mangledName": "$s13CROSSxCoreSDK14ONEpocketErrorO20withdrawalIncompleteyACSaySSG_tcACmF",
+            "moduleName": "CROSSxCoreSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "withdrawalStopped",
+            "printedName": "withdrawalStopped",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CROSSxCoreSDK.ONEpocketError.Type) -> (CROSSxCoreSDK.LegacyWithdrawalSkipReason) -> CROSSxCoreSDK.ONEpocketError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(CROSSxCoreSDK.LegacyWithdrawalSkipReason) -> CROSSxCoreSDK.ONEpocketError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ONEpocketError",
+                        "printedName": "CROSSxCoreSDK.ONEpocketError",
+                        "usr": "s:13CROSSxCoreSDK14ONEpocketErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(reason: CROSSxCoreSDK.LegacyWithdrawalSkipReason)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "LegacyWithdrawalSkipReason",
+                            "printedName": "CROSSxCoreSDK.LegacyWithdrawalSkipReason",
+                            "usr": "s:13CROSSxCoreSDK26LegacyWithdrawalSkipReasonO"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "CROSSxCoreSDK.ONEpocketError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ONEpocketError",
+                        "printedName": "CROSSxCoreSDK.ONEpocketError",
+                        "usr": "s:13CROSSxCoreSDK14ONEpocketErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13CROSSxCoreSDK14ONEpocketErrorO17withdrawalStoppedyAcA26LegacyWithdrawalSkipReasonO_tcACmF",
+            "mangledName": "$s13CROSSxCoreSDK14ONEpocketErrorO17withdrawalStoppedyAcA26LegacyWithdrawalSkipReasonO_tcACmF",
             "moduleName": "CROSSxCoreSDK",
             "declAttributes": [
               "RawDocComment"
@@ -56196,98 +56313,105 @@
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
       "kind": "IntegerLiteral",
-      "offset": 3718,
+      "offset": 4493,
       "length": 13,
       "value": "1000000000"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
       "kind": "IntegerLiteral",
-      "offset": 4107,
+      "offset": 4882,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
       "kind": "Dictionary",
-      "offset": 33865,
+      "offset": 34058,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
-      "kind": "Array",
-      "offset": 33908,
-      "length": 2,
+      "kind": "Dictionary",
+      "offset": 34108,
+      "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
-      "kind": "Array",
-      "offset": 33949,
+      "kind": "StringLiteral",
+      "offset": 34139,
       "length": 2,
-      "value": "[]"
+      "value": "\"\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
-      "kind": "Array",
-      "offset": 33990,
-      "length": 2,
-      "value": "[]"
+      "kind": "IntegerLiteral",
+      "offset": 34213,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
       "kind": "BooleanLiteral",
-      "offset": 35792,
+      "offset": 35822,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
       "kind": "BooleanLiteral",
-      "offset": 35839,
+      "offset": 35871,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
       "kind": "BooleanLiteral",
-      "offset": 35883,
+      "offset": 35918,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
       "kind": "BooleanLiteral",
-      "offset": 35928,
+      "offset": 35962,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
       "kind": "BooleanLiteral",
-      "offset": 35967,
+      "offset": 36007,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
       "kind": "BooleanLiteral",
-      "offset": 36013,
+      "offset": 36046,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
       "kind": "BooleanLiteral",
-      "offset": 36059,
+      "offset": 36092,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
       "kind": "BooleanLiteral",
-      "offset": 36102,
+      "offset": 36138,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/OneWallet\/OneWalletWithdrawalFlow.swift",
+      "kind": "BooleanLiteral",
+      "offset": 36181,
       "length": 5,
       "value": "false"
     },
@@ -56936,6 +57060,13 @@
       "value": "false"
     },
     {
+      "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/Password\/WithdrawalLegacyConsentSheet.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2940,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/Password\/PasswordInputView.swift",
       "kind": "BooleanLiteral",
       "offset": 136,
@@ -57008,7 +57139,7 @@
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Adapters\/Password\/PasswordPresenter.swift",
       "kind": "BooleanLiteral",
-      "offset": 16134,
+      "offset": 16416,
       "length": 5,
       "value": "false"
     },
@@ -58380,63 +58511,63 @@
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
       "kind": "IntegerLiteral",
-      "offset": 1034,
+      "offset": 1062,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
       "kind": "IntegerLiteral",
-      "offset": 1389,
+      "offset": 1417,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
       "kind": "StringLiteral",
-      "offset": 2935,
+      "offset": 3375,
       "length": 22,
       "value": "\"LEGACY_PIN_CANCELLED\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
       "kind": "StringLiteral",
-      "offset": 3055,
+      "offset": 3495,
       "length": 19,
       "value": "\"LEGACY_PIN_LOCKED\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
       "kind": "StringLiteral",
-      "offset": 3234,
+      "offset": 3674,
       "length": 9,
       "value": "\"SUPPORT\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
       "kind": "StringLiteral",
-      "offset": 3352,
+      "offset": 3792,
       "length": 13,
       "value": "\"RETRY_LATER\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
       "kind": "StringLiteral",
-      "offset": 3507,
+      "offset": 3947,
       "length": 13,
       "value": "\"UNAVAILABLE\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
       "kind": "StringLiteral",
-      "offset": 3684,
+      "offset": 4124,
       "length": 23,
       "value": "\"LEGACY_RESULT_UNKNOWN\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/Core\/Types\/OneWalletWithdrawal.swift",
       "kind": "StringLiteral",
-      "offset": 3841,
+      "offset": 4281,
       "length": 28,
       "value": "\"LEGACY_DELETION_INCOMPLETE\""
     },
@@ -58802,7 +58933,7 @@
       "kind": "StringLiteral",
       "offset": 449,
       "length": 15,
-      "value": "\"3.0.0-beta.16\""
+      "value": "\"3.0.0-beta.17\""
     },
     {
       "filePath": "\/Users\/cross\/cicd\/actions-runner\/_work\/crossy-sdk-ios-develop\/crossy-sdk-ios-develop\/Sources\/CROSSxCoreSDK\/SDK\/ONEpocketSDK.swift",

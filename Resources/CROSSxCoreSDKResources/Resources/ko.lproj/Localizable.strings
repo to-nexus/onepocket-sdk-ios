@@ -241,9 +241,14 @@
 /* 원아이디 모드 탈퇴 (GASPQA-6852) */
 "withdrawal.pin.wallet_title" = "원포켓 지갑 PIN 입력";
 "withdrawal.pin.wallet_subtitle" = "지갑 계정을 삭제하려면 원포켓 지갑 PIN 을 입력하세요.";
-"withdrawal.pin.legacy_title" = "CROSSx 지갑 PIN 입력 (2.0)";
-"withdrawal.pin.legacy_subtitle" = "CROSSx(2.0) 지갑도 함께 삭제됩니다. CROSSx 지갑에서 쓰던 PIN 을 입력하세요. PIN 을 모르면 이 화면을 닫고 계속 진행하세요. CROSSx 2.0 지갑은 고객센터를 통해 삭제할 수 있습니다.";
+"withdrawal.pin.oneid_title" = "ONEid PIN 입력";
+"withdrawal.pin.oneid_subtitle" = "ONEid 에서 쓰는 PIN 을 입력하세요.";
+"withdrawal.pin.legacy_title" = "ONEid 이전 PIN 입력";
+"withdrawal.pin.legacy_subtitle" = "ONEid 통합 전에 쓰던 ONEpocket PIN 을 입력하세요. ONEid PIN 과 다를 수 있습니다.";
 "withdrawal.pin.other_wallet_title" = "지갑 PIN 입력";
 "withdrawal.pin.other_wallet_subtitle" = "%1$@ 은(는) 다른 PIN 을 씁니다. %1$@ 의 PIN 을 입력하세요.";
 "withdrawal.pin.wallet_label" = "지갑 %d";
 "error.crossx.withdrawal.incomplete" = "원포켓 지갑 일부를 삭제하지 못했습니다. 다시 시도해 주세요.";
+"error.crossx.withdrawal.stopped" = "계정을 삭제하지 못했습니다. 잠시 후 다시 시도해 주세요.";
+"withdrawal.legacy_consent.checkbox" = "ONEid 통합 이전의 ONEpocket PIN 번호를 입력해야 정상적인 탈퇴가 진행 됩니다.";
+"withdrawal.legacy_consent.continue" = "계속";

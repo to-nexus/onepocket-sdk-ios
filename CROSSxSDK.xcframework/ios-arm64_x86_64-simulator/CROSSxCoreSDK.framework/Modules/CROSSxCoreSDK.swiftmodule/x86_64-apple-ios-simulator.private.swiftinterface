@@ -327,6 +327,9 @@ public enum L10n {
   public static var errorWithdrawalIncomplete: Swift::String {
     get
   }
+  public static var errorWithdrawalStopped: Swift::String {
+    get
+  }
   public static var errorOneIdTermsNotAgreed: Swift::String {
     get
   }
@@ -1023,6 +1026,7 @@ public enum ONEpocketError : Foundation::LocalizedError, Swift::Sendable {
   case countryBlocked
   case legacyMigrationStopped(CROSSxCoreSDK::LegacyMigrationStopReason)
   case withdrawalIncomplete(remainingWallets: [Swift::String])
+  case withdrawalStopped(reason: CROSSxCoreSDK::LegacyWithdrawalSkipReason)
   public var errorDescription: Swift::String? {
     get
   }

@@ -241,9 +241,14 @@
 /* 원아이디 모드 탈퇴 (GASPQA-6852) */
 "withdrawal.pin.wallet_title" = "Enter ONEpocket wallet PIN";
 "withdrawal.pin.wallet_subtitle" = "Enter your ONEpocket wallet PIN to delete your wallet account.";
-"withdrawal.pin.legacy_title" = "Enter CROSSx wallet PIN (2.0)";
-"withdrawal.pin.legacy_subtitle" = "Your CROSSx (2.0) wallet will also be deleted. Enter the PIN you used for your CROSSx wallet. If you don't know this PIN, close this screen to continue. Your CROSSx 2.0 wallet can be deleted through customer support.";
+"withdrawal.pin.oneid_title" = "Enter ONEid PIN";
+"withdrawal.pin.oneid_subtitle" = "Enter the PIN you use with ONEid.";
+"withdrawal.pin.legacy_title" = "Enter pre-ONEid PIN";
+"withdrawal.pin.legacy_subtitle" = "Enter the ONEpocket PIN you used before the ONEid integration. It may be different from your ONEid PIN.";
 "withdrawal.pin.other_wallet_title" = "Enter wallet PIN";
 "withdrawal.pin.other_wallet_subtitle" = "%1$@ uses a different PIN. Enter the PIN for %1$@.";
 "withdrawal.pin.wallet_label" = "Wallet %d";
 "error.crossx.withdrawal.incomplete" = "Some of your ONEpocket wallets could not be deleted. Please try again.";
+"error.crossx.withdrawal.stopped" = "Your account could not be deleted. Please try again later.";
+"withdrawal.legacy_consent.checkbox" = "To complete account deletion, you must enter your ONEpocket PIN from before the ONEid integration.";
+"withdrawal.legacy_consent.continue" = "Continue";
