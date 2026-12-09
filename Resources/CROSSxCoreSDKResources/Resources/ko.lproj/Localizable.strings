@@ -203,15 +203,15 @@
 "error.oauth.session_deallocated" = "인증 세션이 해제되었습니다";
 
 /* ONE ID 로그인 (3.0) */
-"error.oneid.terms_not_agreed" = "계속하려면 ONE ID 필수 약관에 동의해 주세요.";
-"error.oneid.account_not_found" = "ONE ID 계정이 없습니다. 먼저 가입해 주세요.";
-"error.oneid.service_not_linked" = "ONE ID 계정이 아직 원포켓에 연결되지 않았습니다.";
-"error.oneid.authorization_failed" = "ONE ID 로그인에 실패했습니다. 다시 시도해 주세요.";
-"error.oneid.state_mismatch" = "ONE ID 로그인 응답이 요청과 맞지 않습니다. 다시 시도해 주세요.";
-"error.oneid.issuer_mismatch" = "ONE ID 로그인 응답이 예상하지 않은 서버에서 왔습니다.";
-"error.oneid.timeout" = "ONE ID 로그인 시간이 초과되었습니다. 다시 시도해 주세요.";
+"error.oneid.terms_not_agreed" = "계속하려면 ONEid 필수 약관에 동의해 주세요.";
+"error.oneid.account_not_found" = "ONEid 계정이 없습니다. 먼저 가입해 주세요.";
+"error.oneid.service_not_linked" = "ONEid 계정이 아직 원포켓에 연결되지 않았습니다.";
+"error.oneid.authorization_failed" = "ONEid 로그인에 실패했습니다. 다시 시도해 주세요.";
+"error.oneid.state_mismatch" = "ONEid 로그인 응답이 요청과 맞지 않습니다. 다시 시도해 주세요.";
+"error.oneid.issuer_mismatch" = "ONEid 로그인 응답이 예상하지 않은 서버에서 왔습니다.";
+"error.oneid.timeout" = "ONEid 로그인 시간이 초과되었습니다. 다시 시도해 주세요.";
 "error.oneid.session_evicted" = "다른 기기에서 로그인해 로그아웃되었습니다.";
-"error.oneid.session_ended" = "ONE ID 세션이 끝났습니다. 다시 로그인해 주세요.";
+"error.oneid.session_ended" = "ONEid 세션이 끝났습니다. 다시 로그인해 주세요.";
 
 /* 기존 지갑 가져오기 (DEV2TF-3167) — 임시 문구, 기획 확정 전 */
 "error.crossx.legacy_migration.support" = "기존 지갑을 가져올 수 없습니다. 고객센터에 문의해 주세요.";
@@ -231,11 +231,8 @@
 "legacy_import.done.message" = "지갑을 원아이디 계정에 연결했습니다. 지갑 주소는 그대로입니다.";
 "legacy_import.ok" = "확인";
 "legacy_import.not_found.title" = "기존 지갑을 찾지 못했습니다";
-"legacy_import.not_found.message" = "이 원아이디에 연결된 기존 지갑을 찾지 못했습니다.";
+"legacy_import.not_found.message" = "이 원아이디에 연결된 기존 지갑을 찾지 못했습니다. 새 지갑을 만들면 나중에 기존 지갑을 가져올 수 없습니다.";
 "legacy_import.not_found.create" = "새 지갑 만들기";
-"legacy_import.create_warning.title" = "새 지갑을 만들까요?";
-"legacy_import.create_warning.message" = "새 지갑을 만들면 나중에 기존 지갑을 가져올 수 없습니다.";
-"legacy_import.create_warning.confirm" = "만들기";
 "legacy_import.recovery_pin.invalid" = "4자리 복구 PIN 을 입력하세요.";
 
 /* 원아이디 모드 탈퇴 (GASPQA-6852) */
