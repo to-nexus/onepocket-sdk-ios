@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Fixed
+- **찾지 못함 안내를 PIN 설정 안내와 한 화면으로** (DEV2TF-3560) — 기존 지갑을 찾지 못했을 때(`claim` 404 `NO_ACCOUNT`) 「No previous wallet found」 시트 뒤에 「PIN Setup Notice」 시트가 또 떠 새 지갑 만들기를 두 번 묻는 것처럼 보였다. 이제 찾지 못함 시트를 따로 띄우지 않고 PIN 설정 안내 화면의 제목을 「No previous wallet found」로, 맨 위에 찾지 못함 · 경고 문장을, 체크 뒤 주 버튼을 「Create new wallet」로 바꿔 한 번만 묻는다. 이 화면을 닫으면 전과 같이 `userRejected`. PIN 동의 화면은 다른 화면이 떠 있어 표시되지 못하면 1초 뒤 `unknown` 으로 끝난다(전에는 멈출 수 있었다 — 찾지 못함 시트와 같은 보호, 모든 새 지갑 경로에 적용). 안 쓰게 된 문구 키 `legacy_import.cancel` 삭제. 다른 새 지갑 경로의 PIN 안내 화면은 그대로. 공개 API 변경 없음. 요구사항 `legacy-import.md` AC-11 · AC-21
 - **기존 원포켓 회원 전환 확인 시트** (GASPQA-6855) — 2.0 가져오기 확인 시트를 정본 원포켓 시안(Figma node 40000076:29610)으로:
   제목 「Link Your Wallet to ONEid」(20pt), 안내 「Your wallet and assets are safe. …」, 주 버튼 「Continue」. 주소 박스 · 체크 아이콘은 뺐다
   (가져올 주소는 봉투 `expected_address` 에만 쓴다). 1.0 안내 · 찾지 못함 · 경고 · 완료 시트는 그대로. 공개 API 변경 없음

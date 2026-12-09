@@ -226,7 +226,6 @@
 "legacy_import.found.v1_title" = "You already have a ONEpocket";
 "legacy_import.found.v1_message" = "We found your existing wallet backup. Set a new 6-digit PIN, then enter your 4-digit recovery PIN. Wrong recovery PIN attempts also count toward the lock on your existing backup. Your address will be shown after the transfer.";
 "legacy_import.continue" = "Continue";
-"legacy_import.cancel" = "Cancel";
 "legacy_import.done.title" = "Wallet brought over";
 "legacy_import.done.message" = "Your wallet is now linked to your ONEid account. Your wallet address stays the same.";
 "legacy_import.ok" = "OK";
