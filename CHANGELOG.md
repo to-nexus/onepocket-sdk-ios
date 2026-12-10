@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [3.0.0] - 2026-12-10
+
+원아이디(ONE ID) 로그인과 3.0 지갑 서버(one-wallet-api) 연동. 원아이디 키가 없는 앱은 2.x 동작이 그대로다.
+기존 2.0 · 1.0 지갑은 원아이디 로그인 뒤 3.0 으로 가져온다(아래 「기존 지갑 가져오기」 항목).
+
 ### Fixed
 - **찾지 못함 안내를 PIN 설정 안내와 한 화면으로** (DEV2TF-3560) — 기존 지갑을 찾지 못했을 때(`claim` 404 `NO_ACCOUNT`) 「No previous wallet found」 시트 뒤에 「PIN Setup Notice」 시트가 또 떠 새 지갑 만들기를 두 번 묻는 것처럼 보였다. 이제 찾지 못함 시트를 따로 띄우지 않고 PIN 설정 안내 화면의 제목을 「No previous wallet found」로, 맨 위에 찾지 못함 · 경고 문장을, 체크 뒤 주 버튼을 「Create new wallet」로 바꿔 한 번만 묻는다. 이 화면을 닫으면 전과 같이 `userRejected`. PIN 동의 화면은 다른 화면이 떠 있어 표시되지 못하면 1초 뒤 `unknown` 으로 끝난다(전에는 멈출 수 있었다 — 찾지 못함 시트와 같은 보호, 모든 새 지갑 경로에 적용). 안 쓰게 된 문구 키 `legacy_import.cancel` 삭제. 다른 새 지갑 경로의 PIN 안내 화면은 그대로. 공개 API 변경 없음. 요구사항 `legacy-import.md` AC-11 · AC-21
 - **기존 원포켓 회원 전환 확인 시트** (GASPQA-6855) — 2.0 가져오기 확인 시트를 정본 원포켓 시안(Figma node 40000076:29610)으로:
@@ -110,11 +115,6 @@
   (원아이디 로그인 때 남아 있던 2.x PIN 도 지운다). 결정: `context/decisions/0010-oneid-pin-same-store-as-2x.md`
   원아이디 모드에서 저장 PIN 이 없을 때 `setBiometricEnabled` 는 입력 PIN 을 서버로 확인한 뒤 저장한다.
   `ONEpocketPrivateSDK.savePin` 은 확인하지 않으므로 앱이 확인한 PIN 만 넘긴다.
-
-## [3.0.0] - 배포일 미정
-
-원아이디(ONE ID) 로그인과 3.0 지갑 서버(one-wallet-api) 연동. 원아이디 키가 없는 앱은 2.x 동작이 그대로다.
-2.x 지갑을 3.0 으로 옮기는 기능은 없다(신규 회원 기준).
 
 ### Added
 - **원아이디 로그인(3.0) 공개 API** (DEV2TF-2817 · 2818 · 2819 · 2820 · 2857 · 2858) — `isOneIdLoginAvailable()` ·
